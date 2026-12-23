@@ -293,7 +293,7 @@ footer a:hover { color: var(--ink); text-decoration: underline; }
     <ul class="phq-dash">
       <li>Your assistant, set up on your computer</li>
       <li>Skills fitted to how your business runs</li>
-      <li>Training, so you know how to use it</li>
+      <li>A short walkthrough, so you know how to use it</li>
     </ul>
     <p class="phq-fine">You bring the computer and a paid Claude plan. If you mail it in, you cover shipping both ways.</p>
     <a class="phq-btn" href="#quote">Request a quote</a>
@@ -370,6 +370,10 @@ footer a:hover { color: var(--ink); text-decoration: underline; }
 
       <!-- Step 3 -->
       <div class="full ba-step"><span class="ba-num">3</span><h3>Your work</h3></div>
+      <div class="full"><label for="q-need">What do you need?</label>
+        <select id="q-need" name="What they need" required>
+          <option value="">Choose one</option><option>An agent you've already built</option><option>A custom agent or skill made for my business</option><option>A workflow or app connection built for me</option><option>I'm not sure yet</option>
+        </select></div>
       <fieldset class="full" data-group="q-tasks-all" data-max="3">
         <legend>Pick up to 3 tasks to hand off first</legend>
         <div class="checks">
