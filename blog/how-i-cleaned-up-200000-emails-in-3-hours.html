@@ -1,176 +1,86 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<meta name="google-site-verification" content="csgnurf8zdTd9Bm5vtRu2zCBMlDwKs0-W3Qt0EnYcJw" />
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>How I Cleaned Up 200,000 Emails in 3 Hours</title>
-<meta name="description" content="And Finally Hit Inbox Zero">
-<link rel="canonical" href="https://mssheajohnson.com/blog/how-i-cleaned-up-200000-emails-in-3-hours">
-<meta property="og:type" content="article">
-<meta property="og:title" content="How I Cleaned Up 200,000 Emails in 3 Hours">
-<meta property="og:description" content="And Finally Hit Inbox Zero">
-<meta property="og:url" content="https://mssheajohnson.com/blog/how-i-cleaned-up-200000-emails-in-3-hours">
-<meta property="og:image" content="https://mssheajohnson.com/blog/img/how-i-cleaned-up-200000-emails-in-3-hours-thumb.jpg">
+<title>Shea Johnson | Under Construction</title>
+<meta name="description" content="I'm making some updates to my website. Join my email list and I'll keep you posted.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Shea Johnson | Something new is on the way">
+<meta property="og:description" content="I'm making some updates to my website. Join my email list and I'll keep you posted.">
+<meta property="og:url" content="https://mssheajohnson.com/">
+<meta property="og:image" content="https://mssheajohnson.com/assets/og-home-1200x630.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="preload" href="../assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="icon" href="../favicon-32.png" sizes="32x32" type="image/png">
-<link rel="apple-touch-icon" href="../apple-touch-icon.png">
-<link rel="stylesheet" href="blog.css">
-<style>.story pre{white-space:pre-wrap;background:#f6f1f2;border-radius:12px;padding:16px;font-size:15px;margin:0 0 26px} .story figure img{width:100%;height:auto;border-radius:12px} .story figcaption{font-size:14px;color:var(--slate);margin-top:8px;text-align:center} .story ul,.story ol{margin:0 0 26px 1.2em;font-size:20px;line-height:1.75} .story blockquote{border-left:4px solid var(--blush);padding-left:18px;margin:0 0 26px;font-style:italic}</style>
+<link rel="preload" href="/assets/fonts/Alta_regular.otf" as="font" type="font/otf" crossorigin>
+<link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<style>
+@font-face { font-family: "Inter"; src: url("/assets/fonts/inter-latin.woff2") format("woff2"); font-weight: 400 600; font-display: swap; }
+@font-face { font-family: "Alta"; src: url("/assets/fonts/Alta_regular.otf") format("opentype"); font-display: swap; }
+:root { --ink: #2B2B2E; --ink-soft: #46464B; --page: #FFFDFC; --muted: #6B6B72; --line: #EFE3E4; --wash: #FCEBED; --blush: #F4C7CB; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { min-height: 100vh; display: flex; flex-direction: column; background: var(--page); color: var(--ink); font: 400 17px/1.6 "Inter", system-ui, sans-serif; -webkit-font-smoothing: antialiased; overflow-x: clip; }
+img { display: block; max-width: 100%; height: auto; }
+a { color: inherit; }
+:focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; border-radius: 4px; }
+.uc { flex: 1; width: min(1080px, 100% - 40px); margin: 0 auto; padding: 56px 0; display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: clamp(40px, 7vw, 96px); align-items: center; }
+.uc-photo { position: relative; padding: 26px 26px 0; background: var(--wash); border-radius: 999px 999px 0 0; }
+.uc-photo img { width: 100%; aspect-ratio: 4 / 5.4; object-fit: cover; object-position: 50% 30%; border-radius: 999px 999px 0 0; }
+.uc-name { font: 400 24px/1 "Alta", Georgia, serif; }
+.uc-kicker { margin-top: 36px; font: 600 12px/1 "Inter", sans-serif; letter-spacing: 0.18em; text-transform: uppercase; color: var(--muted); }
+.uc h1 { margin-top: 16px; font: 400 clamp(40px, 5.2vw, 66px)/1.04 "Alta", Georgia, serif; }
+.uc-lede { margin-top: 20px; font-size: 19px; color: #55555C; max-width: 36ch; }
+.uc-form { margin-top: 24px; max-width: 420px; }
+.uc-form form { width: 100%; max-width: 420px; margin: 0 !important; box-sizing: border-box; }
+.uc-form button, .uc-form input[type=submit] { background: #2B2B2E !important; border-color: #2B2B2E !important; color: #fff !important; }
+.uc-fine { margin-top: 12px; font-size: 14px; color: var(--muted); }
+.socials { list-style: none; display: flex; flex-wrap: wrap; gap: 10px; margin-top: 28px; }
+.socials a { display: grid; place-items: center; width: 48px; height: 48px; border: 1px solid var(--line); border-radius: 50%; }
+.socials a:hover { background: var(--wash); border-color: var(--blush); }
+.socials svg { width: 20px; height: 20px; fill: var(--ink); }
+.uc-quote { margin-top: 28px; }
+.uc-quote a { font-weight: 600; text-decoration-color: var(--blush); text-decoration-thickness: 2px; text-underline-offset: 5px; }
+footer { padding: 22px 20px 30px; border-top: 1px solid var(--line); color: var(--muted); font-size: 14px; text-align: center; }
+footer a { display: inline-block; padding: 8px 0; }
+@media (max-width: 760px) {
+  .uc { grid-template-columns: 1fr; gap: 28px; padding: 32px 0 48px; text-align: center; align-content: start; }
+  .uc-photo { width: 210px; margin: 0 auto; padding: 14px 14px 0; }
+  .uc-photo img { aspect-ratio: 1 / 1.15; }
+  .uc-kicker { margin-top: 22px; }
+  .uc-lede, .uc-form, .uc-form form { margin-inline: auto !important; }
+  .socials { justify-content: center; }
+}
+</style>
 </head>
 <body>
-
-<nav class="topbar" aria-label="Site">
-  <div class="wrap">
-    <a class="home" href="/">Shea Johnson</a>
-    <span class="nav-right"><a class="nav-link" href="/blog">Blog</a><a class="go" href="/shop">Shop</a></span>
+<main class="uc">
+  <div class="uc-photo"><img src="/assets/shea_hero-960.webp" width="960" height="1200" fetchpriority="high" alt="Shea Johnson"></div>
+  <div>
+    <p class="uc-name">Shea Johnson</p>
+    <p class="uc-kicker">Under construction</p>
+    <h1>Something new is on the way.</h1>
+    <p class="uc-lede">I'm making some updates to my website. Join my email list and I'll keep you posted.</p>
+    <div class="uc-form"><div class="phq-sf" data-sf-form="1xvp25"></div></div>
+    <p class="uc-fine">Unsubscribe anytime.</p>
+    <ul class="socials">
+      <li><a href="https://www.instagram.com/mssheajohnson/" aria-label="Instagram" target="_blank" rel="noopener" title="Instagram"><svg aria-hidden="true" focusable="false" width="24" height="24" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M7.0301.084c-1.2768.0602-2.1487.264-2.911.5634-.7888.3075-1.4575.72-2.1228 1.3877-.6652.6677-1.075 1.3368-1.3802 2.127-.2954.7638-.4956 1.6365-.552 2.914-.0564 1.2775-.0689 1.6882-.0626 4.947.0062 3.2586.0206 3.6671.0825 4.9473.061 1.2765.264 2.1482.5635 2.9107.308.7889.72 1.4573 1.388 2.1228.6679.6655 1.3365 1.0743 2.1285 1.38.7632.295 1.6361.4961 2.9134.552 1.2773.056 1.6884.069 4.9462.0627 3.2578-.0062 3.668-.0207 4.9478-.0814 1.28-.0607 2.147-.2652 2.9098-.5633.7889-.3086 1.4578-.72 2.1228-1.3881.665-.6682 1.0745-1.3378 1.3795-2.1284.2957-.7632.4966-1.636.552-2.9124.056-1.2809.0692-1.6898.063-4.948-.0063-3.2583-.021-3.6668-.0817-4.9465-.0607-1.2797-.264-2.1487-.5633-2.9117-.3084-.7889-.72-1.4568-1.3876-2.1228C21.2982 1.33 20.628.9208 19.8378.6165 19.074.321 18.2017.1197 16.9244.0645 15.6471.0093 15.236-.005 11.977.0014 8.718.0076 8.31.0215 7.0301.0839m.1402 21.6932c-1.17-.0509-1.8053-.2453-2.2287-.408-.5606-.216-.96-.4771-1.3819-.895-.422-.4178-.6811-.8186-.9-1.378-.1644-.4234-.3624-1.058-.4171-2.228-.0595-1.2645-.072-1.6442-.079-4.848-.007-3.2037.0053-3.583.0607-4.848.05-1.169.2456-1.805.408-2.2282.216-.5613.4762-.96.895-1.3816.4188-.4217.8184-.6814 1.3783-.9003.423-.1651 1.0575-.3614 2.227-.4171 1.2655-.06 1.6447-.072 4.848-.079 3.2033-.007 3.5835.005 4.8495.0608 1.169.0508 1.8053.2445 2.228.408.5608.216.96.4754 1.3816.895.4217.4194.6816.8176.9005 1.3787.1653.4217.3617 1.056.4169 2.2263.0602 1.2655.0739 1.645.0796 4.848.0058 3.203-.0055 3.5834-.061 4.848-.051 1.17-.245 1.8055-.408 2.2294-.216.5604-.4763.96-.8954 1.3814-.419.4215-.8181.6811-1.3783.9-.4224.1649-1.0577.3617-2.2262.4174-1.2656.0595-1.6448.072-4.8493.079-3.2045.007-3.5825-.006-4.848-.0608M16.953 5.5864A1.44 1.44 0 1 0 18.39 4.144a1.44 1.44 0 0 0-1.437 1.4424M5.8385 12.012c.0067 3.4032 2.7706 6.1557 6.173 6.1493 3.4026-.0065 6.157-2.7701 6.1506-6.1733-.0065-3.4032-2.771-6.1565-6.174-6.1498-3.403.0067-6.156 2.771-6.1496 6.1738M8 12.0077a4 4 0 1 1 4.008 3.9921A3.9996 3.9996 0 0 1 8 12.0077"/></svg></a></li>
+      <li><a href="https://www.tiktok.com/@msheajohnson" aria-label="TikTok" target="_blank" rel="noopener" title="TikTok"><svg aria-hidden="true" focusable="false" width="24" height="24" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg></a></li>
+      <li><a href="https://www.youtube.com/@mssheajohnson" aria-label="YouTube" target="_blank" rel="noopener" title="YouTube"><svg aria-hidden="true" focusable="false" width="24" height="24" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg></a></li>
+      <li><a href="https://www.linkedin.com/in/mssheajohnson" aria-label="LinkedIn" target="_blank" rel="noopener" title="LinkedIn"><svg aria-hidden="true" focusable="false" width="24" height="24" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg></a></li>
+      <li><a href="https://www.facebook.com/mssheajohnson" aria-label="Facebook" target="_blank" rel="noopener" title="Facebook"><svg aria-hidden="true" focusable="false" width="24" height="24" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M9.101 23.691v-7.98H6.627v-3.667h2.474v-1.58c0-4.085 1.848-5.978 5.858-5.978.401 0 .955.042 1.468.103a8.68 8.68 0 0 1 1.141.195v3.325a8.623 8.623 0 0 0-.653-.036 26.805 26.805 0 0 0-.733-.009c-.707 0-1.259.096-1.675.309a1.686 1.686 0 0 0-.679.622c-.258.42-.374.995-.374 1.752v1.297h3.919l-.386 2.103-.287 1.564h-3.246v8.245C19.396 23.238 24 18.179 24 12.044c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.628 3.874 10.35 9.101 11.647Z"/></svg></a></li>
+      <li><a href="https://x.com/mssheajohnson" aria-label="X" target="_blank" rel="noopener" title="X"><svg aria-hidden="true" focusable="false" width="24" height="24" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z"/></svg></a></li>
+    </ul>
+    <p class="uc-quote">Need my help now? <a href="/ai-assistant#quote">Request a quote</a></p>
   </div>
-</nav>
-
-<main class="narrow">
-  <header class="post-head">
-    <a class="back" href="/blog/">&larr; All posts</a>
-    <span class="kicker">Tools I use</span>
-    <h1>How I Cleaned Up 200,000 Emails in 3 Hours</h1>
-    <p class="sub">And Finally Hit Inbox Zero</p>
-    <div class="byline"><img src="../assets/shea_hero-480.webp" width="44" height="44" alt=""><span><strong>Shea Johnson</strong> &middot; February 2026 &middot; 5 min read</span></div>
-  </header>
-
-  <article class="story">
-<figure><img src="img/how-i-cleaned-up-200000-emails-in-3-hours-thumb.jpg" alt="How I Cleaned Up 200,000 Emails in 3 Hours" loading="lazy"></figure>
-<p>I remember being in one of my old apartments a long time ago.</p>
-<p>I looked at my email inbox and it had reached 100,000 emails.</p>
-<p>I said to myself, “Oh my goodness, I need to clean this up.”</p>
-<p>So I headed over to Google, logged in, and started deleting.</p>
-<p>After about 10 rounds of deleting 50 emails at a time — the maximum allowed — I realized…</p>
-<p><strong>This better not be the only way I can delete my emails.</strong></p>
-<p>Thank goodness I’ve always been this way when it comes to research.</p>
-<p>I get online and start digging.</p>
-<p>I tell myself, “There’s gotta be a solution out there. Someone else has had this problem before.”</p>
-<p><strong>And that’s when I stumbled across an email cleanup software called </strong><a href="https://mailstrom.co/" target="_blank" rel="noopener"><strong>Mailstrom.co.</strong></a></p>
-<p>Now this was about five or six years ago.</p>
-<p>I’ve known about it, talked about it, and shared it ever since.</p>
-<p>I still haven’t made the YouTube tutorial I’ve been wanting to.</p>
-<p>But this is me finally writing the blog post to share the resource.</p>
-<p>A blog post is more realistic for me right now with everything life is throwing at me.</p>
-<p><strong>So here’s another amazing resource I love to share with my business owners.</strong></p>
-<p>It’s been a game changer in my own life.</p>
-<p>It’s relieved the stress of staring at a crazy inbox and not knowing what to do — except maybe create a new email account.</p>
-<p>And I’ve met people who’ve done exactly that.</p>
-<p>Their inboxes got so full that instead of using a tool like <a href="https://mailstrom.co/" target="_blank" rel="noopener">Mailstrom</a>, they just created a new email address.</p>
-<p>That was their solution.</p>
-<p>Hey — I’m all about doing what works for you.</p>
-<p><strong>But for me? That’s just <em>crazy</em>.</strong></p>
-<p>I would have to change my email address with every account I have a relationship with.</p>
-<p>Call all the places — hospitals, banks, memberships, you name it.</p>
-<p>You can imagine how much that would be in today’s digital age.</p>
-<p>And I’d have to do that every time my inbox fills up?</p>
-<p>Yeah… no.</p>
-<p><strong>So for those of you who want to keep your email address like me — and just never knew there was something out there to help you clean it up faster than 50 emails at a time…</strong></p>
-<p>Let me show you my strategy for using <a href="https://mailstrom.co/" target="_blank" rel="noopener">Mailstrom</a>.</p>
-<p>And how I cleaned up 200,000 emails in about three hours.</p>
-<p>Now — I could just give you the link to the software.</p>
-<p>But here’s the truth.</p>
-<p>If you don’t know what I’m about to tell you, you’re gonna spend days cleaning up your email.</p>
-<p><strong>I’ve found a way to fast-track even the cleanup process once you’re inside the platform.</strong></p>
-<h2>Here Are My Rules</h2>
-<p>First — sign up and take advantage of their free trial.</p>
-<p>It’s amazing because it gives you plenty of time to do what I’m about to teach you.</p>
-<p>Each plan increases the number of email inboxes you can clean up and includes features like unlimited removal and how many emails you can review, sort, and delete.</p>
-<p>I’m always cleaning up multiple inboxes, so I go with the Plus plan.</p>
-<p>You can add up to three email accounts.</p>
-<p><strong>But me? I cancel my subscription right after signup to avoid future charges.</strong></p>
-<p><em>Another important tip you might not want to forget.</em></p>
-<p>I’ve only had to deep-clean my email inboxes twice in my life.</p>
-<p>The first time — about 100,000 emails — took several days.</p>
-<p>This time — about a month ago — I cleaned up DOUBLE in less than a fraction of the time.</p>
-<h2>Getting Started</h2>
-<p>Once you’ve signed in and picked your plan, you’ll see a screen that loads your emails.</p>
-<p>After they’ve loaded, you’ll land on your dashboard.</p>
-<p>On the left side, there’s a menu that lets you view messages by sender, subject, or mailing lists.</p>
-<figure><img src="img/how-i-cleaned-up-200000-emails-in-3-hours-2.webp" alt="Screenshot of sidebar menu in Mailstrom.co" loading="lazy"><figcaption>Screenshot of sidebar menu in Mailstrom.co</figcaption></figure>
-<p><strong>This is where the magic happens.</strong></p>
-<p>You’ll also see your Inbox Zero progress.</p>
-<p>If you’ve never heard of “Inbox Zero” — it just means your inbox has reached zero emails.</p>
-<p>It’s a thing, apparently.</p>
-<p>A lot of us don’t know how to get there.</p>
-<p>Hopefully this blog post can help.</p>
-<h2>Step 1: Start With Mailing Lists</h2>
-<p>Here’s what I do first.</p>
-<p>I look at the emails from mailing lists.</p>
-<p>As I click on a sender, I also have the option to click Unsubscribe.</p>
-<figure><img src="img/how-i-cleaned-up-200000-emails-in-3-hours-3.webp" alt="Screenshot of dashboard options in Mailstrom.co" loading="lazy"><figcaption>Screenshot of dashboard options in Mailstrom.co</figcaption></figure>
-<p><strong>Quick tip:</strong> If you select more than one sender at a time, the <strong>Unsubscribe</strong> button turns gray. You can only unsubscribe one at a time.</p>
-<p>Sometimes we have thousands of emails from lists we never unsubscribed from.</p>
-<p>Sometimes I delete the emails but keep the subscription because I still want those notifications.</p>
-<p>Other times, the topic just doesn’t serve me anymore and I want to quiet the noise.</p>
-<p><strong>Here’s what to do:</strong></p>
-<p>Start by selecting senders you know you’re not unsubscribing from.</p>
-<p>Delete those in bulk.</p>
-<p>If you see a sender you don’t recognize, delete the bulk first, then go back and click on that sender to see who it is.</p>
-<p>Once you know, you can decide whether to unsubscribe.</p>
-<p>You’ll usually be redirected to a page where you can click <strong>Unsubscribe</strong>.</p>
-<p>Then keep going — deleting senders in bulk that you’re keeping.</p>
-<h2>Step 2: Sort by Sender</h2>
-<p>Once I’ve handled the mailing list emails, I move over to Sender.</p>
-<p>I start skimming for important names — people or businesses I don’t want to delete.</p>
-<p>This part can feel tedious.</p>
-<p>But what you’re really doing is scanning for names that matter.</p>
-<p><strong>When you find one, select that sender and click the “Move” button at the top of your dashboard.</strong></p>
-<figure><img src="img/how-i-cleaned-up-200000-emails-in-3-hours-4.webp" alt="Screenshot of dashboard options in Mailstrom.co" loading="lazy"><figcaption>Screenshot of dashboard options in Mailstrom.co</figcaption></figure>
-<p>You can create a new folder or add them to one that already exists.</p>
-<p>I had tons of folders from my previous cleanup.</p>
-<p>And when I log into Gmail, I can still see all the folders I created in Mailstrom.</p>
-<p>So everything carries over.</p>
-<h2>Step 3: Check Emails You’ve Sent</h2>
-<p>After I’ve gone through and categorized all my important emails — with a fine-tooth comb —</p>
-<p>I check the list of people I’ve emailed.</p>
-<p>This helps shorten the list of emails I want to keep.</p>
-<p>Most of the time, I want to keep those conversation threads.</p>
-<p>You probably do too.</p>
-<h2>Step 4: The Golden Nugget</h2>
-<p>I’ve never really used the sorting options for Subject or Time.</p>
-<p>But here’s what changed everything for me.</p>
-<p>I noticed there were hundreds of emails where the sender only sent me one email.</p>
-<p>That left thousands of one-off emails that could only be deleted 50 at a time.</p>
-<p><strong>Here’s the trick:</strong></p>
-<p>Scroll all the way down and click <strong>View Messages by Size.</strong></p>
-<figure><img src="img/how-i-cleaned-up-200000-emails-in-3-hours-5.webp" alt="Screenshot of sidebar menu in Mailstrom.co" loading="lazy"><figcaption>Screenshot of sidebar menu in Mailstrom.co</figcaption></figure>
-<p>Now you can delete the rest of your emails by size — and finally hit Inbox Zero.</p>
-<h2>Wrapping Up</h2>
-<p>Since I signed back up to write this blog post, it says I have 786 emails.<br>So I’m going to wrap this up, do some housekeeping, and hit Inbox Zero again.</p>
-<figure><img src="img/how-i-cleaned-up-200000-emails-in-3-hours-6.webp" alt="Screenshot of author achieving Inbox Zero in Mailstrom.co in real time as social proof" loading="lazy"><figcaption>Screenshot of author achieving Inbox Zero in Mailstrom.co in real time as social proof</figcaption></figure>
-<p>I hope this helped.</p>
-<p>And I hope it helps you hit Inbox Zero too.</p>
-<p>So you don’t have to create a new email address every time your inbox fills up.</p>
-<p>Until next time.</p>
-<figure><img src="img/how-i-cleaned-up-200000-emails-in-3-hours-7.webp" alt="Screenshot of author’s inbox status on mailstrom.co several months ago" loading="lazy"><figcaption>Screenshot of author’s inbox status on mailstrom.co several months ago</figcaption></figure>
-<figure><img src="img/how-i-cleaned-up-200000-emails-in-3-hours-8.webp" alt="Screenshot of author’s inbox status on mailstrom.co several months ago" loading="lazy"><figcaption>Screenshot of author’s inbox status on mailstrom.co several months ago</figcaption></figure>
-<p><strong>Clean inbox.</strong></p>
-<p><strong>Clear mind.</strong></p>
-<p><strong>You’ve got this.</strong></p>
-<figure><img src="img/how-i-cleaned-up-200000-emails-in-3-hours-9.webp" alt="Artwork created by author using Canva.com" loading="lazy"><figcaption>Artwork created by author using Canva.com</figcaption></figure>
-  </article>
-
-  <section class="invite" aria-label="Visit the shop">
-<p>And if you’d like to build your own assistant…<br />
-I wrote down every step I took.<br />
-It’s in my shop.</p>
-    <a class="go" href="/shop">Visit the shop</a>
-  </section>
-
-  <div class="signoff"><img class="sig" src="../assets/signature-380.webp" width="170" height="63" alt="Shea Johnson signature"></div>
-  <section class="letter" aria-labelledby="letter-title">
-    <h2 id="letter-title">Get the studio letter.</h2>
-    <p>New posts, free tools and honest notes, sent whenever I make something worth sharing.</p>
-    <div class="signup-embed"><script src="https://cdn.sendfox.com/js/embed.js" data-form="1xvqkn" data-api="https://sendfox.com" async></script></div>
-  </section>
 </main>
+<footer>© Shea Johnson LLC · <a href="mailto:shea@mssheajohnson.com">shea@mssheajohnson.com</a> · <a href="/privacy">Privacy</a></footer>
 
-<footer>
-  <div class="narrow">&copy; Shea Johnson LLC &middot; <a href="/">Home</a> &middot; <a href="/shop">Shop</a> &middot; <a href="/blog/">Blog</a> &middot; <a href="/privacy">Privacy</a></div>
-</footer>
-
+<script>
+/* Load the SendFox form only when it is close to the screen (speed). */
+(function(){var els=document.querySelectorAll('[data-sf-form]');function load(el){if(el.dataset.sfDone)return;el.dataset.sfDone='1';var s=document.createElement('script');s.src='https://cdn.sendfox.com/js/embed.js';s.async=true;s.setAttribute('data-form',el.dataset.sfForm);s.setAttribute('data-api','https://sendfox.com');el.appendChild(s);}
+if(!('IntersectionObserver' in window)){els.forEach(load);return;}var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){load(e.target);io.unobserve(e.target);}});},{rootMargin:'600px 0px'});els.forEach(function(el){io.observe(el);});})();
+</script>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "3c6c1c1c4514467994a7167d63d522a3"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>

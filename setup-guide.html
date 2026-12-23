@@ -2,455 +2,85 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<meta name="google-site-verification" content="csgnurf8zdTd9Bm5vtRu2zCBMlDwKs0-W3Qt0EnYcJw" />
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Build Your AI Executive Assistant: The Setup Guide | Shea Johnson</title>
-<meta name="description" content="My step-by-step setup guide plus my Executive Assistant skill for Claude. Build your own AI assistant on your Mac, at your own pace. $79, an instant download.">
-<link rel="canonical" href="https://mssheajohnson.com/setup-guide">
-<meta property="og:type" content="product">
-<meta property="og:title" content="Build Your AI Executive Assistant: The Setup Guide">
-<meta property="og:description" content="My step-by-step guide plus my Executive Assistant skill for Claude. Build your own AI assistant on your Mac, at your own pace.">
-<meta property="og:url" content="https://mssheajohnson.com/setup-guide">
-<meta property="og:image" content="https://mssheajohnson.com/assets/og-guide-1200x630.jpg">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
+<title>Shea Johnson | Under Construction</title>
+<meta name="description" content="I'm making some updates to my website. Join my email list and I'll keep you posted.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Shea Johnson | Something new is on the way">
+<meta property="og:description" content="I'm making some updates to my website. Join my email list and I'll keep you posted.">
+<meta property="og:url" content="https://mssheajohnson.com/">
+<meta property="og:image" content="https://mssheajohnson.com/assets/og-home-1200x630.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="preload" href="assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="assets/fonts/Alta_regular.otf" as="font" type="font/otf" crossorigin>
-<link rel="preload" as="image" type="image/webp" href="assets/shop/guide-desk-1000.webp" imagesrcset="assets/shop/guide-desk-600.webp 604w, assets/shop/guide-desk-1000.webp 999w" imagesizes="(max-width: 899px) 300px, 480px" fetchpriority="high">
-<link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
-<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preload" href="/assets/fonts/Alta_regular.otf" as="font" type="font/otf" crossorigin>
+<link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <style>
-@font-face { font-family: "Inter"; src: url("assets/fonts/inter-latin.woff2") format("woff2"); font-weight: 400 600; font-style: normal; font-display: swap; }
-@font-face { font-family: "Alta"; src: url("assets/fonts/Alta_regular.otf") format("opentype"); font-display: swap; }
-
-:root {
-  --ink: #2B2B2E;
-  --ink-soft: #46464B;
-  --page: #FFFDFC;
-  --muted: #6B6B72;
-  --body: #55555C;
-  --line: #EFE3E4;
-  --wash: #FCEBED;
-  --blush: #F4C7CB;
-}
+@font-face { font-family: "Inter"; src: url("/assets/fonts/inter-latin.woff2") format("woff2"); font-weight: 400 600; font-display: swap; }
+@font-face { font-family: "Alta"; src: url("/assets/fonts/Alta_regular.otf") format("opentype"); font-display: swap; }
+:root { --ink: #2B2B2E; --ink-soft: #46464B; --page: #FFFDFC; --muted: #6B6B72; --line: #EFE3E4; --wash: #FCEBED; --blush: #F4C7CB; }
 * { box-sizing: border-box; margin: 0; padding: 0; }
-html { scroll-behavior: smooth; }
-body { background: var(--page); color: var(--ink); font: 400 17px/1.65 "Inter", system-ui, sans-serif; -webkit-font-smoothing: antialiased; overflow-x: clip; }
+body { min-height: 100vh; display: flex; flex-direction: column; background: var(--page); color: var(--ink); font: 400 17px/1.6 "Inter", system-ui, sans-serif; -webkit-font-smoothing: antialiased; overflow-x: clip; }
 img { display: block; max-width: 100%; height: auto; }
-picture { display: block; }
 a { color: inherit; }
 :focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; border-radius: 4px; }
-[id] { scroll-margin-top: 84px; }
-.wrap { width: min(1120px, 100% - 32px); margin-inline: auto; }
-@media (min-width: 700px) { .wrap { width: min(1120px, 100% - clamp(48px, 10vw, 160px)); } }
-
-/* ---------- Top bar (same markup as before) ---------- */
-.topbar { position: sticky; top: 0; z-index: 10; padding: 12px 0; background: rgba(255,253,252,0.92); backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px); border-bottom: 1px solid var(--line); }
-.topbar .wrap { display: flex; justify-content: space-between; align-items: center; gap: 16px; }
-.topbar a { text-decoration: none; font-weight: 600; }
-.topbar .home { font-family: "Alta", Georgia, serif; font-weight: 400; font-size: 24px; white-space: nowrap; }
-.topbar .book { font-size: 15px; }
-.topbar .book:hover { text-decoration: underline; text-decoration-color: var(--blush); text-decoration-thickness: 2px; text-underline-offset: 5px; }
-.topbar .btn { display: inline-flex; align-items: center; border-radius: 999px; background: var(--ink); color: #fff; white-space: nowrap; line-height: 1; }
-.topbar .btn:hover { background: var(--ink-soft); }
-@media (max-width: 480px) { .hide-sm { display: none; } .topbar .home { font-size: 20px; } }
-
-/* ---------- Shared (phq-) ---------- */
-.phq-kicker { font: 600 12px/1 "Inter", sans-serif; letter-spacing: 0.18em; text-transform: uppercase; color: var(--muted); }
-.phq-display { font-family: "Alta", Georgia, serif; font-weight: 400; line-height: 0.98; letter-spacing: 0.01em; text-wrap: balance; }
-.phq-btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; font: 600 16px/1 "Inter", sans-serif; padding: 18px 28px; border-radius: 999px; background: var(--ink); color: #fff; text-decoration: none; white-space: nowrap; transition: background .2s ease, transform .2s ease; }
-.phq-btn:hover { background: var(--ink-soft); transform: translateY(-1px); }
-.phq-link { display: inline-block; padding: 12px 0; font: 600 15px/1.4 "Inter", sans-serif; color: var(--ink); text-decoration: underline; text-decoration-color: var(--blush); text-decoration-thickness: 2px; text-underline-offset: 5px; }
-.phq-link:hover { text-decoration-color: var(--ink); }
-.phq-sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
-.phq-buy { margin-top: 34px; display: flex; flex-wrap: wrap; align-items: center; gap: 16px 26px; }
-.phq-price { font: 600 34px/1 "Inter", sans-serif; letter-spacing: -0.02em; }
-.phq-price small { font-size: 15px; font-weight: 500; color: var(--muted); letter-spacing: 0; }
-.phq-fine { margin-top: 18px; font-size: 14px; line-height: 1.55; color: var(--muted); max-width: 46ch; }
-.phq-demo { padding: 56px 0 72px; } .phq-demo-vid { display:block; width:100%; max-width:900px; height:auto; aspect-ratio:16/9; margin:16px auto 12px; border-radius:16px; background:#2B2B2E; box-shadow:0 18px 40px rgba(43,43,46,.18); } .phq-demo .phq-kicker, .phq-demo .phq-fine { text-align:center; } .phq-demo .phq-fine { margin-inline:auto; max-width:60ch; }
-.phq-pages-kicker { margin-top: 48px; text-align:center; } .phq-pages { margin-top: 16px; display:grid; gap:24px; grid-template-columns: repeat(3, 1fr); } .phq-pages img { width:100%; height:auto; border-radius:12px; border:1px solid var(--line); box-shadow:0 10px 28px rgba(43,43,46,.10); background:#fff; } .phq-pages figcaption { margin-top:8px; font-size:13px; color:var(--muted); text-align:center; } @media (max-width: 699px) { .phq-pages { display:flex; overflow-x:auto; scroll-snap-type:x mandatory; padding-bottom:12px; } .phq-pages figure { flex:0 0 72%; scroll-snap-align:start; } }
-.phq-story h2 { font-size: clamp(30px, 4vw, 48px); max-width: 22ch; } .phq-story-body { margin-top: 32px; max-width: 62ch; } .phq-story-body p { font-size: 18px; line-height: 1.7; margin: 0 0 20px; } .phq-story-sign { font-weight: 600; }
-.phq-sec { padding: 104px 0 0; }
-.phq-head h2 { margin-top: 14px; font-size: clamp(36px, 4.6vw, 58px); max-width: 20ch; }
-.phq-head p.body { margin-top: 14px; color: var(--body); max-width: 46ch; }
-.phq-dash { list-style: none; display: grid; gap: 10px; }
-.phq-dash li { position: relative; padding-left: 20px; }
-.phq-dash li::before { content: ""; position: absolute; left: 0; top: 0.78em; width: 9px; height: 2px; border-radius: 2px; background: var(--blush); }
-
-/* ---------- Hero ---------- */
-.phq-hero { padding: 36px 0 72px; }
-.phq-hero-grid { display: grid; gap: 36px; }
-.phq-hero h1 { margin-top: 18px; font-size: clamp(44px, 6.4vw, 88px); max-width: 12ch; }
-.phq-hero .phq-lede { margin-top: 22px; font-size: 19px; line-height: 1.55; color: var(--body); max-width: 36ch; }
-.phq-benefits { list-style: none; margin-top: 22px; display: flex; flex-wrap: wrap; gap: 8px 22px; }
-.phq-benefits li { position: relative; padding-left: 18px; font-size: 16px; }
-.phq-benefits li::before { content: ""; position: absolute; left: 0; top: 0.7em; width: 9px; height: 2px; border-radius: 2px; background: var(--blush); }
-.phq-hero-img { position: relative; }
-.phq-hero-img::before { content: ""; position: absolute; inset: 6% -5% 6% 14%; background: var(--wash); border-radius: 999px 999px 0 0; z-index: -1; }
-.phq-hero-img img { width: 100%; border-radius: 999px 999px 18px 18px; box-shadow: 0 40px 80px -50px rgba(43,43,46,.45); }
-@media (min-width: 900px) {
-  .phq-hero { padding: 64px 0 112px; }
-  .phq-hero-grid { grid-template-columns: 1.05fr 0.95fr; gap: 72px; align-items: center; }
-  .phq-hero-img { width: min(480px, 100%); justify-self: end; }
+.uc { flex: 1; width: min(1080px, 100% - 40px); margin: 0 auto; padding: 56px 0; display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: clamp(40px, 7vw, 96px); align-items: center; }
+.uc-photo { position: relative; padding: 26px 26px 0; background: var(--wash); border-radius: 999px 999px 0 0; }
+.uc-photo img { width: 100%; aspect-ratio: 4 / 5.4; object-fit: cover; object-position: 50% 30%; border-radius: 999px 999px 0 0; }
+.uc-name { font: 400 24px/1 "Alta", Georgia, serif; }
+.uc-kicker { margin-top: 36px; font: 600 12px/1 "Inter", sans-serif; letter-spacing: 0.18em; text-transform: uppercase; color: var(--muted); }
+.uc h1 { margin-top: 16px; font: 400 clamp(40px, 5.2vw, 66px)/1.04 "Alta", Georgia, serif; }
+.uc-lede { margin-top: 20px; font-size: 19px; color: #55555C; max-width: 36ch; }
+.uc-form { margin-top: 24px; max-width: 420px; }
+.uc-form form { width: 100%; max-width: 420px; margin: 0 !important; box-sizing: border-box; }
+.uc-form button, .uc-form input[type=submit] { background: #2B2B2E !important; border-color: #2B2B2E !important; color: #fff !important; }
+.uc-fine { margin-top: 12px; font-size: 14px; color: var(--muted); }
+.socials { list-style: none; display: flex; flex-wrap: wrap; gap: 10px; margin-top: 28px; }
+.socials a { display: grid; place-items: center; width: 48px; height: 48px; border: 1px solid var(--line); border-radius: 50%; }
+.socials a:hover { background: var(--wash); border-color: var(--blush); }
+.socials svg { width: 20px; height: 20px; fill: var(--ink); }
+.uc-quote { margin-top: 28px; }
+.uc-quote a { font-weight: 600; text-decoration-color: var(--blush); text-decoration-thickness: 2px; text-underline-offset: 5px; }
+footer { padding: 22px 20px 30px; border-top: 1px solid var(--line); color: var(--muted); font-size: 14px; text-align: center; }
+footer a { display: inline-block; padding: 8px 0; }
+@media (max-width: 760px) {
+  .uc { grid-template-columns: 1fr; gap: 28px; padding: 32px 0 48px; text-align: center; align-content: start; }
+  .uc-photo { width: 210px; margin: 0 auto; padding: 14px 14px 0; }
+  .uc-photo img { aspect-ratio: 1 / 1.15; }
+  .uc-kicker { margin-top: 22px; }
+  .uc-lede, .uc-form, .uc-form form { margin-inline: auto !important; }
+  .socials { justify-content: center; }
 }
-@media (max-width: 899px) {
-  .phq-hero-img { width: min(300px, 80%); justify-self: center; }
-  .phq-hero { padding: 24px 0 64px; }
-  .phq-hero-grid { gap: 28px; }
-  .phq-hero h1 { margin-top: 12px; font-size: 42px; }
-  .phq-hero .phq-lede { font-size: 18px; margin-top: 16px; }
-  .phq-hero .phq-buy .phq-btn { flex: 1 1 100%; }
-}
-
-/* ---------- Line icons (inline SVG, dark gray on blush) ---------- */
-.phq-ic { display: grid; place-items: center; flex: none; width: 52px; height: 52px; border-radius: 50%; background: var(--blush); }
-.phq-ic svg { width: 26px; height: 26px; fill: none; stroke: #2B2B2E; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
-.phq-icons { list-style: none; margin-top: 40px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 32px 24px; }
-@media (min-width: 800px) { .phq-icons { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 32px 40px; } }
-.phq-icons li { display: grid; gap: 14px; align-content: start; font: 600 18px/1.4 "Inter", sans-serif; letter-spacing: -0.005em; }
-.phq-cards { margin-top: 36px; display: grid; gap: 20px; }
-@media (min-width: 800px) { .phq-cards { grid-template-columns: repeat(3, 1fr); gap: 28px; } }
-.phq-card { display: flex; gap: 18px; align-items: flex-start; padding: 22px; border: 1px solid var(--line); border-radius: 18px; background: #fff; }
-.phq-card h3 { font: 600 18px/1.35 "Inter", sans-serif; }
-.phq-card p { margin-top: 6px; color: var(--body); font-size: 16px; }
-.phq-marks { list-style: none; display: grid; gap: 12px; }
-.phq-marks li { display: flex; align-items: center; gap: 12px; }
-.phq-marks .phq-ic { width: 30px; height: 30px; }
-.phq-marks .phq-ic svg { width: 17px; height: 17px; stroke-width: 2; }
-.phq-marks.no .phq-ic { background: #F1EEEE; }
-.phq-story-full > summary { list-style: none; cursor: pointer; }
-.phq-story-full > summary::-webkit-details-marker { display: none; }
-.phq-story-full[open] > summary { display: none; }
-.phq-story:has(.phq-story-full[open]) .phq-story-short { display: none; }
-.phq-shotnote { margin-top: 16px; font-size: 14px; color: var(--muted); }
-
-/* ---------- Texting me (phone mock) ---------- */
-.phq-txt { margin-top: 104px; background: var(--ink); color: #F3ECEC; }
-.phq-txt .wrap { padding: 88px 0; display: grid; gap: 48px; align-items: center; }
-@media (min-width: 900px) { .phq-txt .wrap { grid-template-columns: 0.9fr 1.1fr; gap: 88px; } }
-.phq-txt .phq-kicker { color: var(--blush); }
-.phq-txt h2 { margin-top: 14px; font-size: clamp(38px, 5vw, 62px); color: #fff; }
-.phq-txt p.body { margin-top: 18px; color: #D9D3D4; font-size: 18px; max-width: 42ch; }
-.phq-phone { width: min(320px, 100%); justify-self: center; background: #FFFDFC; border-radius: 40px; padding: 18px 14px 26px; box-shadow: 0 0 0 8px #3A3A3F, 0 40px 80px -30px rgba(0,0,0,.6); color: var(--ink); }
-.phq-phone .bar { text-align: center; font: 600 13px/1 "Inter", sans-serif; color: var(--muted); padding: 6px 0 14px; border-bottom: 1px solid var(--line); margin-bottom: 14px; }
-.phq-phone .bar b { display: block; margin-top: 6px; color: var(--ink); font-size: 15px; }
-.phq-msgs { display: grid; gap: 8px; }
-.phq-msgs p { max-width: 82%; padding: 10px 14px; border-radius: 18px; font-size: 15px; line-height: 1.4; }
-.phq-msgs .in { background: #F1EEEE; border-bottom-left-radius: 6px; justify-self: start; }
-.phq-msgs .out { background: var(--blush); border-bottom-right-radius: 6px; justify-self: end; }
-.phq-msgs .t { max-width: none; padding: 6px 0 0; font-size: 11px; color: var(--muted); text-align: center; justify-self: center; }
-.phq-phone .note { margin-top: 16px; text-align: center; font-size: 12px; color: var(--muted); }
-
-/* ---------- Social proof ---------- */
-.phq-rate { margin-top: 18px; display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; font-size: 15px; color: var(--muted); }
-.phq-rate .stars { color: var(--ink); letter-spacing: 3px; font-size: 18px; }
-.phq-rate a { color: var(--ink); text-decoration-color: var(--blush); text-decoration-thickness: 2px; text-underline-offset: 4px; }
-.phq-quotes { margin-top: 44px; columns: 3 280px; column-gap: 48px; }
-.phq-quotes figure { break-inside: avoid; margin: 0 0 40px; padding-left: 22px; border-left: 2px solid var(--blush); }
-.phq-quotes blockquote { font: 500 19px/1.5 "Inter", sans-serif; letter-spacing: -0.005em; }
-.phq-quotes figcaption { margin-top: 10px; font-size: 14px; color: var(--muted); }
-.phq-quotes figcaption b { color: var(--ink); font-weight: 600; }
-.phq-shots { margin-top: 40px; display: grid; gap: 14px; grid-template-columns: 0.98fr 1.6fr; align-items: start; }
-.phq-shots figure { min-width: 0; }
-@media (min-width: 800px) { .phq-shots { gap: 32px; } }
-.phq-shots img { width: 100%; height: auto; border-radius: 14px; }
-.phq-shots figcaption { margin-top: 10px; font-size: 13px; line-height: 1.45; color: var(--muted); }
-.phq-shots figcaption b { color: var(--ink); font-weight: 600; }
-.phq-sub h3 { font: 600 13px/1.4 "Inter", sans-serif; letter-spacing: 0.14em; text-transform: uppercase; padding-bottom: 14px; border-bottom: 1px solid var(--ink); }
-.phq-sub > p { margin-top: 12px; font-size: 14px; color: var(--muted); }
-/* Text-message screenshots: add a <figure> per screenshot once the sender has said yes in writing. Hidden until it has at least one. */
-.phq-texts { margin-top: 32px; display: grid; gap: 28px; justify-items: center; align-items: start; }
-@media (min-width: 700px) { .phq-texts { grid-template-columns: repeat(2, 1fr); } }
-@media (min-width: 1100px) { .phq-texts { grid-template-columns: repeat(4, 1fr); } }
-.phq-texts figure { width: min(380px, 100%); }
-.phq-texts img { width: 100%; height: auto; border-radius: 16px; border: 1px solid var(--line); }
-.phq-texts figcaption { margin-top: 8px; font-size: 13px; color: var(--muted); }
-
-/* ---------- What's inside ---------- */
-.phq-inside { margin-top: 36px; display: grid; gap: 28px 72px; }
-@media (min-width: 800px) { .phq-inside { grid-template-columns: 1fr 1fr; } }
-.phq-inside h3 { font: 600 20px/1.3 "Inter", sans-serif; }
-.phq-inside p { margin-top: 6px; color: var(--body); max-width: 44ch; }
-
-/* ---------- How it works + fit check ---------- */
-.phq-steps { list-style: none; counter-reset: st; margin-top: 36px; display: grid; gap: 28px 56px; }
-@media (min-width: 800px) { .phq-steps { grid-template-columns: repeat(3, 1fr); } }
-.phq-steps li { counter-increment: st; }
-.phq-steps li::before { content: counter(st); display: grid; place-items: center; width: 40px; height: 40px; border-radius: 50%; background: var(--blush); font: 600 17px/1 "Inter", sans-serif; margin-bottom: 14px; }
-.phq-steps h3 { font: 600 20px/1.3 "Inter", sans-serif; }
-.phq-steps p { margin-top: 6px; color: var(--body); }
-.phq-fit { margin-top: 36px; display: grid; gap: 36px 72px; }
-@media (min-width: 800px) { .phq-fit { grid-template-columns: 1fr 1fr; } }
-.phq-fit h3 { font: 600 18px/1.3 "Inter", sans-serif; margin-bottom: 14px; }
-.phq-midbuy { margin-top: 48px; }
-@media (max-width: 520px) { .phq-midbuy .phq-btn { width: 100%; } }
-@media (max-width: 699px) {
-  .phq-texts { display: flex; overflow-x: auto; gap: 16px; scroll-snap-type: x mandatory; padding-bottom: 12px; justify-items: initial; }
-  .phq-texts figure { flex: 0 0 78%; scroll-snap-align: start; }
-}
-.phq-swipe { display: none; }
-@media (max-width: 699px) { .phq-swipe { display: block; } }
-
-/* ---------- FAQ ---------- */
-.phq-faq { margin-top: 32px; max-width: 780px; border-top: 1px solid var(--line); }
-.phq-faq details { border-bottom: 1px solid var(--line); padding: 20px 0; }
-.phq-faq summary { cursor: pointer; list-style: none; font: 600 18px/1.4 "Inter", sans-serif; display: flex; justify-content: space-between; gap: 20px; }
-.phq-faq summary::-webkit-details-marker { display: none; }
-.phq-faq summary::after { content: "+"; font-size: 24px; line-height: 1; color: #D98C95; }
-.phq-faq details[open] summary::after { content: "\2212"; }
-.phq-faq details p { margin-top: 10px; color: var(--body); max-width: 64ch; }
-
-/* ---------- Get it ---------- */
-.phq-get { margin-top: 104px; background: var(--wash); text-align: center; }
-.phq-get .wrap { padding: 96px 0; display: grid; justify-items: center; }
-.phq-get .phq-kicker { line-height: 1.6; }
-.phq-get h2 { margin-top: 16px; font-size: clamp(40px, 5.4vw, 68px); }
-.phq-get .phq-buy { justify-content: center; margin-top: 30px; }
-.phq-get .phq-fine { margin-inline: auto; max-width: 52ch; }
-.phq-get .after { margin-top: 22px; font-size: 14px; color: var(--muted); max-width: 52ch; }
-.phq-get .indie { margin-top: 14px; font-size: 13px; color: var(--muted); }
-@media (max-width: 520px) { .phq-get .wrap { padding: 72px 0; } .phq-get .phq-buy .phq-btn { flex: 1 1 100%; } }
-
-footer { border-top: 1px solid #F1E6E7; padding: 32px 0 48px; color: var(--muted); font-size: 15px; }
-footer .wrap { display: flex; justify-content: space-between; gap: 20px; flex-wrap: wrap; }
-footer a { display: inline-block; padding: 12px 0; text-decoration: none; color: var(--muted); }
-footer a:hover { color: var(--ink); text-decoration: underline; }
-
-@media (max-width: 699px) { .phq-sec { padding-top: 80px; } .phq-txt, .phq-get { margin-top: 80px; } .phq-txt .wrap { padding: 64px 0; } .phq-sub { margin-top: 64px; } }
-@media (prefers-reduced-motion: no-preference) {
-  .phq-hero h1, .phq-hero-img { animation: phq-rise 900ms cubic-bezier(.2,.7,.2,1) both; }
-  .phq-hero-img { animation-delay: 140ms; }
-  @keyframes phq-rise { from { opacity: 0; transform: translateY(16px); } to { opacity: 1; transform: none; } }
-}
-@media (prefers-reduced-motion: reduce) { .phq-btn { transition: none; } .phq-btn:hover { transform: none; } }
 </style>
 </head>
 <body>
-
-<nav class="topbar" aria-label="Site">
-  <div class="wrap">
-    <a class="home" href="/">Shea Johnson</a>
-    <span style="display:flex;gap:16px;align-items:center"><a class="book hide-sm" href="/shop">Shop</a><a class="btn" style="padding:12px 18px;font-size:15px" href="https://www.etsy.com/listing/4594099032" target="_blank" rel="noopener">Get it on Etsy · $79</a></span>
-  </div>
-</nav>
-
-<main>
-<header class="phq-hero">
-  <div class="wrap phq-hero-grid">
-    <div>
-      <p class="phq-kicker">The setup guide · Mac edition</p>
-      <h1 class="phq-display">An agent that works while you sleep.</h1>
-      <p class="phq-lede">A step-by-step guide plus my Executive Assistant skill. You build your own AI assistant on your Mac, in about an hour and a half.</p>
-      <div class="phq-buy">
-        <span class="phq-price">$79<small> one time</small></span>
-        <a class="phq-btn" href="https://www.etsy.com/listing/4594099032" target="_blank" rel="noopener">Get it on Etsy · $79</a>
-        <a class="phq-link" href="#inside">See what's inside</a>
-      </div>
-      <p class="phq-fine">Instant download. Needs a Mac (macOS 13 or newer) and a paid Claude plan.</p>
-    </div>
-    <div class="phq-hero-img">
-      <picture><source type="image/webp" srcset="assets/shop/guide-desk-600.webp 604w, assets/shop/guide-desk-1000.webp 999w" sizes="(max-width: 899px) 300px, 480px"><img src="assets/shop/guide-desk-1000.jpg" srcset="assets/shop/guide-desk-600.jpg 604w, assets/shop/guide-desk-1000.jpg 999w" sizes="(max-width: 899px) 300px, 480px" width="999" height="1240" fetchpriority="high" alt="The Powerhouse Entrepreneur Executive Assistant setup guide on an iPad"></picture>
-    </div>
-  </div>
-</header>
-
-<section class="phq-sec" style="padding-top:0" aria-labelledby="does-title">
-  <div class="wrap">
-    <h2 id="does-title" class="phq-kicker">What it does</h2>
-    <ul class="phq-icons">
-      <li><span class="phq-ic" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 7 8.5 6 8.5-6"/></svg></span>Sorts your inbox and drafts replies.</li>
-      <li><span class="phq-ic" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M8 3v4M16 3v4M3 10h18M8 14h2M14 14h2M8 17h2"/></svg></span>Guards your calendar and sets reminders.</li>
-      <li><span class="phq-ic" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"/></svg></span>Briefs you every morning and evening.</li>
-      <li><span class="phq-ic" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>Sends nothing without your OK.</li>
+<main class="uc">
+  <div class="uc-photo"><img src="/assets/shea_hero-960.webp" width="960" height="1200" fetchpriority="high" alt="Shea Johnson"></div>
+  <div>
+    <p class="uc-name">Shea Johnson</p>
+    <p class="uc-kicker">Under construction</p>
+    <h1>Something new is on the way.</h1>
+    <p class="uc-lede">I'm making some updates to my website. Join my email list and I'll keep you posted.</p>
+    <div class="uc-form"><div class="phq-sf" data-sf-form="1xvp25"></div></div>
+    <p class="uc-fine">Unsubscribe anytime.</p>
+    <ul class="socials">
+      <li><a href="https://www.instagram.com/mssheajohnson/" aria-label="Instagram" target="_blank" rel="noopener" title="Instagram"><svg aria-hidden="true" focusable="false" width="24" height="24" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M7.0301.084c-1.2768.0602-2.1487.264-2.911.5634-.7888.3075-1.4575.72-2.1228 1.3877-.6652.6677-1.075 1.3368-1.3802 2.127-.2954.7638-.4956 1.6365-.552 2.914-.0564 1.2775-.0689 1.6882-.0626 4.947.0062 3.2586.0206 3.6671.0825 4.9473.061 1.2765.264 2.1482.5635 2.9107.308.7889.72 1.4573 1.388 2.1228.6679.6655 1.3365 1.0743 2.1285 1.38.7632.295 1.6361.4961 2.9134.552 1.2773.056 1.6884.069 4.9462.0627 3.2578-.0062 3.668-.0207 4.9478-.0814 1.28-.0607 2.147-.2652 2.9098-.5633.7889-.3086 1.4578-.72 2.1228-1.3881.665-.6682 1.0745-1.3378 1.3795-2.1284.2957-.7632.4966-1.636.552-2.9124.056-1.2809.0692-1.6898.063-4.948-.0063-3.2583-.021-3.6668-.0817-4.9465-.0607-1.2797-.264-2.1487-.5633-2.9117-.3084-.7889-.72-1.4568-1.3876-2.1228C21.2982 1.33 20.628.9208 19.8378.6165 19.074.321 18.2017.1197 16.9244.0645 15.6471.0093 15.236-.005 11.977.0014 8.718.0076 8.31.0215 7.0301.0839m.1402 21.6932c-1.17-.0509-1.8053-.2453-2.2287-.408-.5606-.216-.96-.4771-1.3819-.895-.422-.4178-.6811-.8186-.9-1.378-.1644-.4234-.3624-1.058-.4171-2.228-.0595-1.2645-.072-1.6442-.079-4.848-.007-3.2037.0053-3.583.0607-4.848.05-1.169.2456-1.805.408-2.2282.216-.5613.4762-.96.895-1.3816.4188-.4217.8184-.6814 1.3783-.9003.423-.1651 1.0575-.3614 2.227-.4171 1.2655-.06 1.6447-.072 4.848-.079 3.2033-.007 3.5835.005 4.8495.0608 1.169.0508 1.8053.2445 2.228.408.5608.216.96.4754 1.3816.895.4217.4194.6816.8176.9005 1.3787.1653.4217.3617 1.056.4169 2.2263.0602 1.2655.0739 1.645.0796 4.848.0058 3.203-.0055 3.5834-.061 4.848-.051 1.17-.245 1.8055-.408 2.2294-.216.5604-.4763.96-.8954 1.3814-.419.4215-.8181.6811-1.3783.9-.4224.1649-1.0577.3617-2.2262.4174-1.2656.0595-1.6448.072-4.8493.079-3.2045.007-3.5825-.006-4.848-.0608M16.953 5.5864A1.44 1.44 0 1 0 18.39 4.144a1.44 1.44 0 0 0-1.437 1.4424M5.8385 12.012c.0067 3.4032 2.7706 6.1557 6.173 6.1493 3.4026-.0065 6.157-2.7701 6.1506-6.1733-.0065-3.4032-2.771-6.1565-6.174-6.1498-3.403.0067-6.156 2.771-6.1496 6.1738M8 12.0077a4 4 0 1 1 4.008 3.9921A3.9996 3.9996 0 0 1 8 12.0077"/></svg></a></li>
+      <li><a href="https://www.tiktok.com/@msheajohnson" aria-label="TikTok" target="_blank" rel="noopener" title="TikTok"><svg aria-hidden="true" focusable="false" width="24" height="24" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg></a></li>
+      <li><a href="https://www.youtube.com/@mssheajohnson" aria-label="YouTube" target="_blank" rel="noopener" title="YouTube"><svg aria-hidden="true" focusable="false" width="24" height="24" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg></a></li>
+      <li><a href="https://www.linkedin.com/in/mssheajohnson" aria-label="LinkedIn" target="_blank" rel="noopener" title="LinkedIn"><svg aria-hidden="true" focusable="false" width="24" height="24" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg></a></li>
+      <li><a href="https://www.facebook.com/mssheajohnson" aria-label="Facebook" target="_blank" rel="noopener" title="Facebook"><svg aria-hidden="true" focusable="false" width="24" height="24" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M9.101 23.691v-7.98H6.627v-3.667h2.474v-1.58c0-4.085 1.848-5.978 5.858-5.978.401 0 .955.042 1.468.103a8.68 8.68 0 0 1 1.141.195v3.325a8.623 8.623 0 0 0-.653-.036 26.805 26.805 0 0 0-.733-.009c-.707 0-1.259.096-1.675.309a1.686 1.686 0 0 0-.679.622c-.258.42-.374.995-.374 1.752v1.297h3.919l-.386 2.103-.287 1.564h-3.246v8.245C19.396 23.238 24 18.179 24 12.044c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.628 3.874 10.35 9.101 11.647Z"/></svg></a></li>
+      <li><a href="https://x.com/mssheajohnson" aria-label="X" target="_blank" rel="noopener" title="X"><svg aria-hidden="true" focusable="false" width="24" height="24" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z"/></svg></a></li>
     </ul>
+    <p class="uc-quote">Need my help now? <a href="/ai-assistant#quote">Request a quote</a></p>
   </div>
-</section>
-
-<section class="phq-demo" aria-labelledby="demo-title">
-  <div class="wrap">
-    <p class="phq-kicker" id="demo-title">See it live · from my workshop</p>
-    <video class="phq-demo-vid" src="assets/video/guide-demo.mp4" poster="assets/video/guide-demo-poster.jpg" controls playsinline preload="none" width="1280" height="720" aria-label="Shea showing her AI assistant live at a workshop, with captions"></video>
-    <p class="phq-fine">My own setup, live at a workshop. The guide builds the executive assistant, and it can make simple graphics too. The social media team in this clip is mine and is not part of the guide.</p>
-  </div>
-</section>
-
-<section id="inside" class="phq-sec" style="padding-top:0" aria-labelledby="inside-title">
-  <div class="wrap">
-    <div class="phq-head">
-      <p class="phq-kicker">What's inside</p>
-      <h2 id="inside-title" class="phq-display">Everything in one download.</h2>
-    </div>
-    <div class="phq-cards">
-      <div class="phq-card"><span class="phq-ic" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></svg></span><div><h3>The guide (PDF, 10 pages)</h3><p>Plain words. Copy and paste. No code.</p></div></div>
-      <div class="phq-card"><span class="phq-ic" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M12 3c.6 4.6 3.4 7.4 8 8-4.6.6-7.4 3.4-8 8-.6-4.6-3.4-7.4-8-8 4.6-.6 7.4-3.4 8-8z"/></svg></span><div><h3>The Executive Assistant skill</h3><p>It interviews you, then gets to work.</p></div></div>
-      <div class="phq-card"><span class="phq-ic" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M3 7a2 2 0 0 1 2-2h4l2 2.5h8a2 2 0 0 1 2 2V17a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg></span><div><h3>Setup files and a commands sheet</h3><p>Everything is already typed for you.</p></div></div>
-    </div>
-    <p class="phq-kicker phq-pages-kicker">A peek inside</p>
-    <div class="phq-pages">
-      <figure><picture><source type="image/webp" srcset="assets/guide-pages/page-1.webp"><img src="assets/guide-pages/page-1.jpg" width="700" height="906" loading="lazy" decoding="async" alt="The cover of the setup guide: Powerhouse Entrepreneur Executive Assistant, Works While You Sleep"></picture><figcaption>The cover.</figcaption></figure>
-      <figure><picture><source type="image/webp" srcset="assets/guide-pages/page-2.webp"><img src="assets/guide-pages/page-2.jpg" width="700" height="906" loading="lazy" decoding="async" alt="The welcome page of the setup guide, listing what your assistant will do when you're done"></picture><figcaption>What your assistant will do.</figcaption></figure>
-      <figure><picture><source type="image/webp" srcset="assets/guide-pages/page-7.webp"><img src="assets/guide-pages/page-7.jpg" width="700" height="906" loading="lazy" decoding="async" alt="The Important to know page: sleep, briefings, keys stay private, and nothing sent without your yes"></picture><figcaption>Good to know before you start.</figcaption></figure>
-    </div>
-  </div>
-</section>
-
-<section class="phq-sec" aria-labelledby="how-title">
-  <div class="wrap">
-    <div class="phq-head">
-      <p class="phq-kicker">How it works</p>
-      <h2 id="how-title" class="phq-display">Three steps.</h2>
-    </div>
-    <ol class="phq-steps">
-      <li><h3>Download.</h3><p>Your files arrive right after checkout.</p></li>
-      <li><h3>Follow the guide.</h3><p>About an hour and a half. Stop any time.</p></li>
-      <li><h3>Meet your assistant.</h3><p>It interviews you, then starts on your inbox and calendar.</p></li>
-    </ol>
-  </div>
-</section>
-
-<section class="phq-sec" aria-labelledby="fit-title">
-  <div class="wrap">
-    <div class="phq-head">
-      <p class="phq-kicker">Is this for you?</p>
-      <h2 id="fit-title" class="phq-display">An honest fit check.</h2>
-    </div>
-    <div class="phq-fit">
-      <div><h3>For you if</h3><ul class="phq-marks">
-        <li><span class="phq-ic" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>You run a small business.</li>
-        <li><span class="phq-ic" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>You have a Mac.</li>
-        <li><span class="phq-ic" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>You can follow written steps.</li>
-      </ul></div>
-      <div><h3>Not for you if</h3><ul class="phq-marks no">
-        <li><span class="phq-ic" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M7 7l10 10M17 7 7 17"/></svg></span>You're on Windows or a Chromebook.</li>
-        <li><span class="phq-ic" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M7 7l10 10M17 7 7 17"/></svg></span>You want someone to set it up for you.</li>
-        <li><span class="phq-ic" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M7 7l10 10M17 7 7 17"/></svg></span>You don't want a paid Claude plan.</li>
-      </ul></div>
-    </div>
-    <div class="phq-midbuy"><a class="phq-btn" href="https://www.etsy.com/listing/4594099032" target="_blank" rel="noopener">Get it on Etsy · $79</a></div>
-  </div>
-</section>
-
-<section class="phq-txt" aria-labelledby="txt-title">
-  <div class="wrap">
-    <div class="phq-phone" role="img" aria-label="Example text messages from Shea's AI assistant">
-      <p class="bar">My assistant<b>Today</b></p>
-      <div class="phq-msgs">
-        <p class="in">Good morning, Shea. 3 emails need you today.</p>
-        <p class="in">I drafted replies for 2 of them. Want to read them?</p>
-        <p class="out">Yes, send them over.</p>
-        <p class="in">Here they are. Nothing goes out until you say yes.</p>
-        <p class="t">Evening</p>
-        <p class="in">Your wrap-up: 2 meetings tomorrow. I set a reminder for the first one.</p>
-      </div>
-      <p class="note">Example messages</p>
-    </div>
-    <div>
-      <p class="phq-kicker">My assistant, texting me</p>
-      <h2 id="txt-title" class="phq-display">It drafts. You decide.</h2>
-      <p class="body">She drafts and waits for my yes. Nothing is sent, posted, bought or deleted without it.</p>
-    </div>
-  </div>
-</section>
-
-<section class="phq-sec" aria-labelledby="proof-title">
-  <div class="wrap">
-    <div class="phq-head">
-      <p class="phq-kicker">Kind words</p>
-      <h2 id="proof-title" class="phq-display">What people say.</h2>
-      <p class="body">About my coaching and AI training. These are not reviews of the guide.</p>
-    </div>
-    <p class="phq-rate"><span class="stars" aria-hidden="true">★</span><span>4.8 from 56 reviews on <a href="https://www.trustpilot.com/review/mssheajohnson.com" target="_blank" rel="noopener">Trustpilot</a> (coaching &amp; AI training)</span></p>
-    <div class="phq-quotes">
-      <figure><blockquote>“She was amazing at explaining every single details in a manner you can understand and not feel overwhelmed”</blockquote><figcaption><b>Karly</b> · Trustpilot, June 2025</figcaption></figure>
-      <figure><blockquote>“Her approach was clear, patient, and tailored to my needs, making complex tools easy to understand and apply.”</blockquote><figcaption><b>Torica</b> · Trustpilot, June 2025</figcaption></figure>
-    </div>
-    <p><a class="phq-link" href="https://www.trustpilot.com/review/mssheajohnson.com" target="_blank" rel="noopener">Read all 56 reviews on Trustpilot</a></p>
-
-    <div class="phq-shots">
-      <figure><picture><source type="image/webp" srcset="assets/proof/action-diana-setup.webp"><img src="assets/proof/action-diana-setup.jpg" width="608" height="620" loading="lazy" decoding="async" alt="Shea working with Diana at her shop, Lady &amp; the Leash, during an AI assistant setup"></picture><figcaption><b>Diana</b> · Lady &amp; the Leash · complimentary setup</figcaption></figure>
-      <figure><picture><source type="image/webp" srcset="assets/proof/action-tamicka-laughing-800.webp"><img src="assets/proof/action-tamicka-laughing.jpg" width="1200" height="750" loading="lazy" decoding="async" alt="Shea and Tamicka laughing together at a laptop during an AI assistant setup"></picture><figcaption><b>Tamicka</b> · House of Seven Café · complimentary setup</figcaption></figure>
-    </div>
-    <p class="phq-shotnote">In-person setups I did for business owners. They are not buyers of the guide.</p>
-
-    <div class="phq-midbuy"><a class="phq-btn" href="https://www.etsy.com/listing/4594099032" target="_blank" rel="noopener">Get it on Etsy · $79</a></div>
-  </div>
-</section>
-
-<section class="phq-sec phq-story" aria-labelledby="story-title">
-  <div class="wrap">
-    <div class="phq-head">
-      <p class="phq-kicker">My story</p>
-      <h2 id="story-title" class="phq-display">Why I'm sharing this with you</h2>
-    </div>
-    <div class="phq-story-body phq-story-short">
-      <p>Before my assistant, every morning started the same way.<br>I'd check my email and make a to-do list of every reply I owed.<br>That could easily take an hour and a half. Two, if I was dragging my feet.</p>
-      <p>I built my own assistant out of curiosity.</p>
-      <p>It wasn't all easy. The first time, the installation took me five days.</p>
-      <p>Now the same setup takes me about 90 minutes.<br>It was painful in the beginning… <em>but you really do get through it.</em></p>
-      <p>And you won't have to go through any of that.</p>
-      <p><em>I'm so blessed that I have to share this blessing with others.</em></p>
-      <p class="phq-story-sign">— Shea</p>
-    </div>
-    <details class="phq-story-full">
-      <summary class="phq-link">Read my full story</summary>
-      <div class="phq-story-body">
-      <p>Before my assistant, every morning started the same way.<br>I'd check my email and make a to-do list of every reply I owed.<br>Then I'd go to each social media inbox and do it all again… just in case something needed an urgent reply.<br>That could easily take an hour and a half. Two, if I was dragging my feet.</p>
-      <p>I've been on the computer since I was a kid. I'm the one who figured out how to move our family's files off floppy disks and onto our new home computer.</p>
-      <p>I built my own assistant out of curiosity.<br>I looked it up.</p>
-      <p>It wasn't all easy. The first time, the installation took me five days, and I spent days stuck on one piece of it. I remember going almost 24 hours with no sleep. I remember wanting to stay up all night until Micro Center opened so I could drive there and grab a unique piece that I needed for the computer.</p>
-      <p>I had to learn when to let something go.</p>
-      <p>Now the same setup takes me about 90 minutes.<br>It was painful in the beginning… <em>but you really do get through it.</em></p>
-      <p>And you won't have to go through any of that. Your setup should take about an hour and a half, start to finish.</p>
-      <p>Now I wake up to a summary of my inbox. My assistant brings me up to speed on my conversations: who I still owe a reply, who hasn't gotten back to me, and what needs an answer right away. It even checks my texts for anything important. It keeps me on top of my schedule, lets me know what appointments are coming up, and keeps my calendar up to date.</p>
-      <p>I'm so blown away by what it's done for me.<br>I want business owners to make their lives easier and not get left behind.<br><em>I'm so blessed that I have to share this blessing with others.</em></p>
-      <p class="phq-story-sign">— Shea</p>
-      </div>
-    </details>
-  </div>
-</section>
-
-<section class="phq-sec" aria-labelledby="faq-title">
-  <div class="wrap">
-    <div class="phq-head">
-      <p class="phq-kicker">Questions</p>
-      <h2 id="faq-title" class="phq-display">Good to know.</h2>
-    </div>
-    <div class="phq-faq">
-      <details><summary>Do I need to be technical?</summary><p>No. Every step is copy and paste, explained in plain words first.</p></details>
-      <details><summary>How long does setup take?</summary><p>About an hour and a half, and you can stop and pick up where you left off.</p></details>
-      <details><summary>What does Claude cost?</summary><p>You'll need a paid Claude account. Any paid plan works, and the starter plan is fine. It's paid to Claude, not to me, so check <a href="https://claude.ai" target="_blank" rel="noopener">claude.ai</a> for today's price.</p></details>
-      <details><summary>Is this only for Mac?</summary><p>Yes. It works inside your Mac's own apps, like Calendar, Notes and Reminders.</p></details>
-      <details><summary>Does my Mac have to stay on?</summary><p>It needs to be on, but sleep is fine. If your Mac is asleep when a job is due, it runs as soon as the Mac wakes. You can also set your Mac to wake itself before your morning briefing.</p></details>
-      <details><summary>Will it send things on its own?</summary><p>No. It drafts and asks first. Nothing is sent, posted, bought or deleted without your OK.</p></details>
-      <details><summary>What about my privacy?</summary><p>Your assistant lives on your own Mac, and your files stay there. When it works on something, like an email or your calendar, that piece is sent to Claude to process, under your own Claude account's privacy settings. I never see your data.</p></details>
-      <details><summary>How do I get my files?</summary><p>It's an instant download from Etsy. On etsy.com, open Purchases and tap Download Files. The Etsy phone app can't download files, so use a browser or your computer.</p></details>
-      <details><summary>What if a step doesn't work?</summary><p>The guide is self-guided and has its own troubleshooting section. For a download or file problem, message me through Etsy.</p></details>
-      <details><summary>Can I get a refund?</summary><p>All sales are final on digital downloads. If a file won't download or open, message me on Etsy and I'll make it right.</p></details>
-    </div>
-    <div class="phq-midbuy"><a class="phq-btn" href="https://www.etsy.com/listing/4594099032" target="_blank" rel="noopener">Get it on Etsy · $79</a></div>
-  </div>
-</section>
-
-<section id="get" class="phq-get" aria-labelledby="get-title">
-  <div class="wrap">
-    <h2 id="get-title" class="phq-display">Start building yours.</h2>
-    <div class="phq-buy">
-      <span class="phq-price">$79<small> one time</small></span>
-      <a class="phq-btn" href="https://www.etsy.com/listing/4594099032" target="_blank" rel="noopener">Get it on Etsy · $79</a>
-    </div>
-    <p class="phq-fine">Instant download on Etsy. Needs a Mac (macOS 13 or newer) and a paid Claude plan.</p>
-    <p class="indie">Independent. Not sponsored by Anthropic.</p>
-  </div>
-</section>
 </main>
+<footer>© Shea Johnson LLC · <a href="mailto:shea@mssheajohnson.com">shea@mssheajohnson.com</a> · <a href="/privacy">Privacy</a></footer>
 
-<footer>
-  <div class="wrap">
-    <span>© Shea Johnson LLC</span>
-    <a href="/">Back to the studio</a>
-  </div>
-</footer>
-
+<script>
+/* Load the SendFox form only when it is close to the screen (speed). */
+(function(){var els=document.querySelectorAll('[data-sf-form]');function load(el){if(el.dataset.sfDone)return;el.dataset.sfDone='1';var s=document.createElement('script');s.src='https://cdn.sendfox.com/js/embed.js';s.async=true;s.setAttribute('data-form',el.dataset.sfForm);s.setAttribute('data-api','https://sendfox.com');el.appendChild(s);}
+if(!('IntersectionObserver' in window)){els.forEach(load);return;}var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){load(e.target);io.unobserve(e.target);}});},{rootMargin:'600px 0px'});els.forEach(function(el){io.observe(el);});})();
+</script>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "3c6c1c1c4514467994a7167d63d522a3"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>

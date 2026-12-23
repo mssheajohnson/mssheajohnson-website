@@ -1,182 +1,86 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<meta name="google-site-verification" content="csgnurf8zdTd9Bm5vtRu2zCBMlDwKs0-W3Qt0EnYcJw" />
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>I Built a 24/7 AI Assistant That Runs My Business While I Sleep</title>
-<meta name="description" content="Here’s exactly how it happened">
-<link rel="canonical" href="https://mssheajohnson.com/blog/i-built-a-24-7-ai-assistant-that-runs-my-business-while-i-sleep">
-<meta property="og:type" content="article">
-<meta property="og:title" content="I Built a 24/7 AI Assistant That Runs My Business While I Sleep">
-<meta property="og:description" content="Here’s exactly how it happened">
-<meta property="og:url" content="https://mssheajohnson.com/blog/i-built-a-24-7-ai-assistant-that-runs-my-business-while-i-sleep">
-<meta property="og:image" content="https://mssheajohnson.com/blog/img/i-built-a-24-7-ai-assistant-that-runs-my-business-while-i-sleep-thumb.jpg">
+<title>Shea Johnson | Under Construction</title>
+<meta name="description" content="I'm making some updates to my website. Join my email list and I'll keep you posted.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Shea Johnson | Something new is on the way">
+<meta property="og:description" content="I'm making some updates to my website. Join my email list and I'll keep you posted.">
+<meta property="og:url" content="https://mssheajohnson.com/">
+<meta property="og:image" content="https://mssheajohnson.com/assets/og-home-1200x630.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="preload" href="../assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="icon" href="../favicon-32.png" sizes="32x32" type="image/png">
-<link rel="apple-touch-icon" href="../apple-touch-icon.png">
-<link rel="stylesheet" href="blog.css">
-<style>.story figure img{width:100%;height:auto;border-radius:12px} .story figcaption{font-size:14px;color:var(--slate);margin-top:8px;text-align:center} .story ul,.story ol{margin:0 0 26px 1.2em;font-size:20px;line-height:1.75} .story blockquote{border-left:4px solid var(--blush);padding-left:18px;margin:0 0 26px;font-style:italic}</style>
+<link rel="preload" href="/assets/fonts/Alta_regular.otf" as="font" type="font/otf" crossorigin>
+<link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<style>
+@font-face { font-family: "Inter"; src: url("/assets/fonts/inter-latin.woff2") format("woff2"); font-weight: 400 600; font-display: swap; }
+@font-face { font-family: "Alta"; src: url("/assets/fonts/Alta_regular.otf") format("opentype"); font-display: swap; }
+:root { --ink: #2B2B2E; --ink-soft: #46464B; --page: #FFFDFC; --muted: #6B6B72; --line: #EFE3E4; --wash: #FCEBED; --blush: #F4C7CB; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { min-height: 100vh; display: flex; flex-direction: column; background: var(--page); color: var(--ink); font: 400 17px/1.6 "Inter", system-ui, sans-serif; -webkit-font-smoothing: antialiased; overflow-x: clip; }
+img { display: block; max-width: 100%; height: auto; }
+a { color: inherit; }
+:focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; border-radius: 4px; }
+.uc { flex: 1; width: min(1080px, 100% - 40px); margin: 0 auto; padding: 56px 0; display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: clamp(40px, 7vw, 96px); align-items: center; }
+.uc-photo { position: relative; padding: 26px 26px 0; background: var(--wash); border-radius: 999px 999px 0 0; }
+.uc-photo img { width: 100%; aspect-ratio: 4 / 5.4; object-fit: cover; object-position: 50% 30%; border-radius: 999px 999px 0 0; }
+.uc-name { font: 400 24px/1 "Alta", Georgia, serif; }
+.uc-kicker { margin-top: 36px; font: 600 12px/1 "Inter", sans-serif; letter-spacing: 0.18em; text-transform: uppercase; color: var(--muted); }
+.uc h1 { margin-top: 16px; font: 400 clamp(40px, 5.2vw, 66px)/1.04 "Alta", Georgia, serif; }
+.uc-lede { margin-top: 20px; font-size: 19px; color: #55555C; max-width: 36ch; }
+.uc-form { margin-top: 24px; max-width: 420px; }
+.uc-form form { width: 100%; max-width: 420px; margin: 0 !important; box-sizing: border-box; }
+.uc-form button, .uc-form input[type=submit] { background: #2B2B2E !important; border-color: #2B2B2E !important; color: #fff !important; }
+.uc-fine { margin-top: 12px; font-size: 14px; color: var(--muted); }
+.socials { list-style: none; display: flex; flex-wrap: wrap; gap: 10px; margin-top: 28px; }
+.socials a { display: grid; place-items: center; width: 48px; height: 48px; border: 1px solid var(--line); border-radius: 50%; }
+.socials a:hover { background: var(--wash); border-color: var(--blush); }
+.socials svg { width: 20px; height: 20px; fill: var(--ink); }
+.uc-quote { margin-top: 28px; }
+.uc-quote a { font-weight: 600; text-decoration-color: var(--blush); text-decoration-thickness: 2px; text-underline-offset: 5px; }
+footer { padding: 22px 20px 30px; border-top: 1px solid var(--line); color: var(--muted); font-size: 14px; text-align: center; }
+footer a { display: inline-block; padding: 8px 0; }
+@media (max-width: 760px) {
+  .uc { grid-template-columns: 1fr; gap: 28px; padding: 32px 0 48px; text-align: center; align-content: start; }
+  .uc-photo { width: 210px; margin: 0 auto; padding: 14px 14px 0; }
+  .uc-photo img { aspect-ratio: 1 / 1.15; }
+  .uc-kicker { margin-top: 22px; }
+  .uc-lede, .uc-form, .uc-form form { margin-inline: auto !important; }
+  .socials { justify-content: center; }
+}
+</style>
 </head>
 <body>
-
-<nav class="topbar" aria-label="Site">
-  <div class="wrap">
-    <a class="home" href="/">Shea Johnson</a>
-    <span class="nav-right"><a class="nav-link" href="/blog">Blog</a><a class="go" href="/shop">Shop</a></span>
+<main class="uc">
+  <div class="uc-photo"><img src="/assets/shea_hero-960.webp" width="960" height="1200" fetchpriority="high" alt="Shea Johnson"></div>
+  <div>
+    <p class="uc-name">Shea Johnson</p>
+    <p class="uc-kicker">Under construction</p>
+    <h1>Something new is on the way.</h1>
+    <p class="uc-lede">I'm making some updates to my website. Join my email list and I'll keep you posted.</p>
+    <div class="uc-form"><div class="phq-sf" data-sf-form="1xvp25"></div></div>
+    <p class="uc-fine">Unsubscribe anytime.</p>
+    <ul class="socials">
+      <li><a href="https://www.instagram.com/mssheajohnson/" aria-label="Instagram" target="_blank" rel="noopener" title="Instagram"><svg aria-hidden="true" focusable="false" width="24" height="24" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M7.0301.084c-1.2768.0602-2.1487.264-2.911.5634-.7888.3075-1.4575.72-2.1228 1.3877-.6652.6677-1.075 1.3368-1.3802 2.127-.2954.7638-.4956 1.6365-.552 2.914-.0564 1.2775-.0689 1.6882-.0626 4.947.0062 3.2586.0206 3.6671.0825 4.9473.061 1.2765.264 2.1482.5635 2.9107.308.7889.72 1.4573 1.388 2.1228.6679.6655 1.3365 1.0743 2.1285 1.38.7632.295 1.6361.4961 2.9134.552 1.2773.056 1.6884.069 4.9462.0627 3.2578-.0062 3.668-.0207 4.9478-.0814 1.28-.0607 2.147-.2652 2.9098-.5633.7889-.3086 1.4578-.72 2.1228-1.3881.665-.6682 1.0745-1.3378 1.3795-2.1284.2957-.7632.4966-1.636.552-2.9124.056-1.2809.0692-1.6898.063-4.948-.0063-3.2583-.021-3.6668-.0817-4.9465-.0607-1.2797-.264-2.1487-.5633-2.9117-.3084-.7889-.72-1.4568-1.3876-2.1228C21.2982 1.33 20.628.9208 19.8378.6165 19.074.321 18.2017.1197 16.9244.0645 15.6471.0093 15.236-.005 11.977.0014 8.718.0076 8.31.0215 7.0301.0839m.1402 21.6932c-1.17-.0509-1.8053-.2453-2.2287-.408-.5606-.216-.96-.4771-1.3819-.895-.422-.4178-.6811-.8186-.9-1.378-.1644-.4234-.3624-1.058-.4171-2.228-.0595-1.2645-.072-1.6442-.079-4.848-.007-3.2037.0053-3.583.0607-4.848.05-1.169.2456-1.805.408-2.2282.216-.5613.4762-.96.895-1.3816.4188-.4217.8184-.6814 1.3783-.9003.423-.1651 1.0575-.3614 2.227-.4171 1.2655-.06 1.6447-.072 4.848-.079 3.2033-.007 3.5835.005 4.8495.0608 1.169.0508 1.8053.2445 2.228.408.5608.216.96.4754 1.3816.895.4217.4194.6816.8176.9005 1.3787.1653.4217.3617 1.056.4169 2.2263.0602 1.2655.0739 1.645.0796 4.848.0058 3.203-.0055 3.5834-.061 4.848-.051 1.17-.245 1.8055-.408 2.2294-.216.5604-.4763.96-.8954 1.3814-.419.4215-.8181.6811-1.3783.9-.4224.1649-1.0577.3617-2.2262.4174-1.2656.0595-1.6448.072-4.8493.079-3.2045.007-3.5825-.006-4.848-.0608M16.953 5.5864A1.44 1.44 0 1 0 18.39 4.144a1.44 1.44 0 0 0-1.437 1.4424M5.8385 12.012c.0067 3.4032 2.7706 6.1557 6.173 6.1493 3.4026-.0065 6.157-2.7701 6.1506-6.1733-.0065-3.4032-2.771-6.1565-6.174-6.1498-3.403.0067-6.156 2.771-6.1496 6.1738M8 12.0077a4 4 0 1 1 4.008 3.9921A3.9996 3.9996 0 0 1 8 12.0077"/></svg></a></li>
+      <li><a href="https://www.tiktok.com/@msheajohnson" aria-label="TikTok" target="_blank" rel="noopener" title="TikTok"><svg aria-hidden="true" focusable="false" width="24" height="24" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg></a></li>
+      <li><a href="https://www.youtube.com/@mssheajohnson" aria-label="YouTube" target="_blank" rel="noopener" title="YouTube"><svg aria-hidden="true" focusable="false" width="24" height="24" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg></a></li>
+      <li><a href="https://www.linkedin.com/in/mssheajohnson" aria-label="LinkedIn" target="_blank" rel="noopener" title="LinkedIn"><svg aria-hidden="true" focusable="false" width="24" height="24" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg></a></li>
+      <li><a href="https://www.facebook.com/mssheajohnson" aria-label="Facebook" target="_blank" rel="noopener" title="Facebook"><svg aria-hidden="true" focusable="false" width="24" height="24" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M9.101 23.691v-7.98H6.627v-3.667h2.474v-1.58c0-4.085 1.848-5.978 5.858-5.978.401 0 .955.042 1.468.103a8.68 8.68 0 0 1 1.141.195v3.325a8.623 8.623 0 0 0-.653-.036 26.805 26.805 0 0 0-.733-.009c-.707 0-1.259.096-1.675.309a1.686 1.686 0 0 0-.679.622c-.258.42-.374.995-.374 1.752v1.297h3.919l-.386 2.103-.287 1.564h-3.246v8.245C19.396 23.238 24 18.179 24 12.044c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.628 3.874 10.35 9.101 11.647Z"/></svg></a></li>
+      <li><a href="https://x.com/mssheajohnson" aria-label="X" target="_blank" rel="noopener" title="X"><svg aria-hidden="true" focusable="false" width="24" height="24" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z"/></svg></a></li>
+    </ul>
+    <p class="uc-quote">Need my help now? <a href="/ai-assistant#quote">Request a quote</a></p>
   </div>
-</nav>
-
-<main class="narrow">
-  <header class="post-head">
-    <a class="back" href="/blog/">&larr; All posts</a>
-    <span class="kicker">AI made simple</span>
-    <h1>I Built a 24/7 AI Assistant That Runs My Business While I Sleep</h1>
-    <p class="sub">Here’s exactly how it happened</p>
-    <div class="byline"><img src="../assets/shea_hero-480.webp" width="44" height="44" alt=""><span><strong>Shea Johnson</strong> &middot; March 2026 &middot; 8 min read</span></div>
-  </header>
-
-  <article class="story">
-<figure><img src="img/i-built-a-24-7-ai-assistant-that-runs-my-business-while-i-sleep-thumb.jpg" alt="I Built a 24/7 AI Assistant That Runs My Business While I Sleep" loading="lazy"></figure>
-<p><em>Update: My Mac Mini is resting for now, and it&#x27;s coming back soon.</em></p>
-<p>It&#x27;s 4:55 AM.</p>
-<p>I&#x27;m staring at a screen I never thought I&#x27;d understand…</p>
-<p>And my autonomous AI agent just messaged me on Telegram.</p>
-<p>She&#x27;s finally up and running on the Mac Mini in my office.</p>
-<p>Let me start from the beginning.</p>
-<p>I just learned how to set up autonomous AI agents — essentially virtual employees that could work 24/7 around the clock.</p>
-<p>Several days ago, I would have never touched the &quot;Terminal&quot; on my MacBook Air.</p>
-<p>A little black box that has all the code lines in it.</p>
-<p>Well, yeah.</p>
-<p>Months ago I downloaded an AI assistant onto my desktop.</p>
-<p>I wanted to clean up my file folders.</p>
-<p>I remember trying to activate that feature and it didn&#x27;t work that time so I gave up.</p>
-<p>But I wish I never did that — and I know better than to do that because that&#x27;s just the exact thing and the exact problem that keeps people from learning and moving forward.</p>
-<p>But something pulled me back.</p>
-<p>I just remember wanting to try again —</p>
-<p>Now I am inside of my Terminal, in my MacBook Air mainframe, and I feel like I have been coding and doing this for years.</p>
-<p>And it has literally only been about two weeks.</p>
-<p>I&#x27;ve downloaded programs. I&#x27;ve copied and pasted code. I&#x27;ve gone into other websites. I&#x27;ve installed tools I&#x27;d never even heard of.</p>
-<p>And now I know how to train and build bots.</p>
-<p>And with my bots, I&#x27;m going to be able to build out teams and departments for each business that I own.</p>
-<p>My first project right now?</p>
-<p>Training a bot to be my executive assistant. I call it &quot;Project Kelsey.&quot;</p>
-<p>I already created her persona. I&#x27;ve already started mapping out the workflows and the way things will go.</p>
-<p>And on top of her…</p>
-<p>I&#x27;ve built out an advisory board with complete character profiles — the same way you would if you were writing a book.</p>
-<p>Because for me it needs to make sense.</p>
-<p>I don&#x27;t want to talk to a generic bot.</p>
-<p>I want bots who are going to say at the end of our board meeting where they&#x27;re going for Christmas this year with the family or on a cruise for spring break with the kids.</p>
-<p>I care about them already.</p>
-<p>And I think that&#x27;s what makes technology fun.</p>
-<p>In fact, all it does is bring me back to when I was a kid.</p>
-<p>The Sims game.</p>
-<p>I would go to Best Buy, buy every expansion pack and play on my computer all day and night.</p>
-<p>Until I could no longer stay awake, fall asleep, just to wake up and do it all over again the next day.</p>
-<p>I remember building all those mansions. I remember building all those lives and living through them.</p>
-<p>This started around 13 years old and went on until I was about 21, until I had to start spending my time elsewhere.</p>
-<p>I had to leave the job in the Sims, and get one in the real world.</p>
-<p>Still…</p>
-<p>Building these bots?</p>
-<p>It&#x27;s nostalgic for me.</p>
-<p>Brings back childhood memories.</p>
-<p>These memories… resurfacing my love for technology.</p>
-<p>When I created the personas, I put in certain details — how I want my executive assistant to request vacation time periodically and how I want her to have a lunch break.</p>
-<p>I described her personality to a tee.</p>
-<p>I gave my advisors families.</p>
-<p>Some of them are married.</p>
-<p>Some of them have children.</p>
-<p>Some of them only have one child or two.</p>
-<p>I said to my AI assistant, <em>&quot;I want to create these personas and I want them to be the archetype of their field. What kind of home? What kind of personality? What kind of life does that person typically have?&quot;</em></p>
-<p>And I built out characters. Just like playing the Sims back in the day.</p>
-<p>Now imagine this.</p>
-<p>You have three companies and they all have an advisory board and they all have the HR team and they all have the social media team and they all have the finance team — and all of these teams are running off of one device sitting on your desk.</p>
-<p>Can they totally replace a human being? No.</p>
-<p>Am I still testing and trying all of this out? Of course.</p>
-<p>But the amazing things I&#x27;ve done with my AI assistant — is mind-blowing.</p>
-<p>I&#x27;m a part of the spirit that drives those developers to put out open-source software so that people like me can experience it. So that people like me can build something meaningful with it.</p>
-<p>And I&#x27;m doing the same. I want to share this. I want to make it accessible and I want to make it easy for people.</p>
-<p>Because everyone deserves to live out their highest potential.</p>
-<p>When you came into existence and you opened your eyes, you entered a reality where that was possible.</p>
-<p>I stand on that. I believe in that. And I&#x27;m a part of that movement.</p>
-<p>So cheers to you.</p>
-<p>Now… let me tell you what actually happened.</p>
-<p>I purchased the Mac Mini about four days before I ever opened the box. It sat there, untouched.</p>
-<p>Because I&#x27;m a research kind of person and I wanted to make sure I didn&#x27;t need to return it.</p>
-<p>The setup process actually started about two weeks ago. I was researching as much as I could — reading, watching, asking questions, testing things on my MacBook Air, learning the Terminal for the first time. Making sure I understood what I was getting into before I committed.</p>
-<p>Two weeks of preparation. And only when I was confident — I broke the seal.</p>
-<p>Day one. 5:30 PM.</p>
-<p>I unboxed the Mac Mini, plugged it into my smart TV, connected the mouse, keyboard, and started setting everything up.</p>
-<p>I was downloading programs, configuring settings, copying and pasting code into the Terminal…</p>
-<p>And I did not stop until 6 AM the next morning. Twelve and a half hours straight.</p>
-<p>And then — I got locked out. Everything had to be erased and reinstalled.</p>
-<p>All of it.</p>
-<p>Gone.</p>
-<p>I&#x27;m not going to lie — that moment almost broke me.</p>
-<p>Day two.</p>
-<p>I had to go to Micro Center again. Now, only running off of five hours of sleep within the last 48 hours.</p>
-<p>Mind you, I live an hour away and this was my third time there.</p>
-<p>And the store didn&#x27;t have one of the items I needed — an HDMI dummy plug — so I had to order that off Amazon.</p>
-<p>I drank a cup of coffee knowing I was running on fumes.</p>
-<p>I honestly thought I was going to pass out and just do it tomorrow.</p>
-<p>But at 10:30 PM, I sat back down in front of the same Mac Mini that was already plugged in and waiting — and reinstalled everything from scratch.</p>
-<p>Becoming more and more familiar with words like Python, Node and Git…</p>
-<p>I also asked my AI assistant to please teach me things — I really did learn as I went along.</p>
-<p>And at 4:55 AM…</p>
-<p>After 12 more hours of installing software, verifying every tool, configuring the server, and troubleshooting errors…</p>
-<p>I can confidently and proudly announce that my autonomous AI agent is fully functioning.</p>
-<p>Like the internet promised.</p>
-<p>But I didn&#x27;t stop there.</p>
-<p>Once the server was running and the core software was installed, I kept going.</p>
-<p>I set up my AI agent platform — the orchestration engine that manages the bot, her skills, her memory, and her connections to the outside world.</p>
-<p>Then I set up Telegram. This allows me to chat and make requests through a conversation.</p>
-<p>I installed every skill I wanted — image generation, PDF processing, speech-to-text, summarization…</p>
-<p>I created an iCloud account and signed it into the Mac Mini so my agent could access native Apple apps — Notes, Reminders, Calendar. I went through every permission screen, allowing access one by one.</p>
-<p>I&#x27;m an Apple ecosystem person, so this was gold for me.</p>
-<p>I set up the Google Workspace connections so my agent could work with Gmail, Google Drive, Google Calendar, and Google Docs.</p>
-<p>And let me be honest — there was a lot of troubleshooting.</p>
-<p>Back and forth. Errors. Fixes. More errors. More fixes.</p>
-<p>But at the end of the day, my agent was able to successfully use both Google Workspace and iCloud native applications on the Mac Mini.</p>
-<p>I tested every single default skill that came with the platform.</p>
-<p>I verified every connection was working properly.</p>
-<p>And most importantly — I confirmed the server stays on.</p>
-<p>It doesn&#x27;t sleep. It doesn&#x27;t shut down. My agent is running 24/7, and I can actively chat with her from my phone at any time.</p>
-<p>I&#x27;ll be honest — I also spent about three hours trying to set up iMessage so my agent could message me natively through my iPhone.</p>
-<p>But I gave up on it.</p>
-<p>Sometimes that&#x27;s the right call. Telegram is already configured, already working, already built out. If that&#x27;s the tradeoff — using Telegram instead of iMessage — I&#x27;m willing to deal with it. Not every battle is worth fighting when the war is already being won.</p>
-<p>Where I am right now as I write this?</p>
-<p>The server is live. The skills all work. The bot is chatting with me on Telegram.</p>
-<p>My next steps are to finish training my agent on her full identity and personality — the soul documents, the memory, the character I built for her. I wanted to make sure everything was stable first before I gave her a soul.</p>
-<p>And then I&#x27;m loading all of the knowledge and training documents onto an external drive — and making sure my agent can access that drive for all her reference materials.</p>
-<p>I&#x27;m still going. I&#x27;m still building. I&#x27;m still learning.</p>
-<p>But the foundation is solid.</p>
-<p>If you are not tech-savvy, you can totally do this setup with patience, determination and a positive attitude.</p>
-<p>No one held my hand or gave me guidance throughout this process.</p>
-<p>This was all 100% research and using my AI assistant to help me.</p>
-<h2>What I Learned</h2>
-<p>The Terminal isn&#x27;t scary. It&#x27;s just a conversation in a different language. And my AI assistant translates for you once installed.</p>
-<p>Once installed, I stopped typing commands. I just started talking.</p>
-<p><em>&quot;Install this.&quot; &quot;Fix that.&quot; &quot;Check if everything is working.&quot;</em></p>
-<p>And it did it.</p>
-<p>There was troubleshooting. There were errors. There were moments I wanted to quit. But I kept going.</p>
-<p>And now I have an AI agent running on a server in my home, accessible from my phone, connected to Google Workspace and iCloud, with skills for image generation, document processing, speech-to-text, and more.</p>
-<p>If I can do this, you can too.</p>
-<p>Want the step-by-step guide I wrote from all of this? It’s in my shop. <a href="/shop">mssheajohnson.com/shop</a></p>
-<p>Until next time — go be a powerhouse.</p>
-  </article>
-
-  <div class="signoff"><img class="sig" src="../assets/signature-380.webp" width="170" height="63" alt="Shea Johnson signature"></div>
-  <section class="letter" aria-labelledby="letter-title">
-    <h2 id="letter-title">Get the studio letter.</h2>
-    <p>New posts, free tools and honest notes, sent whenever I make something worth sharing.</p>
-    <div class="signup-embed"><script src="https://cdn.sendfox.com/js/embed.js" data-form="1xvqkn" data-api="https://sendfox.com" async></script></div>
-  </section>
 </main>
+<footer>© Shea Johnson LLC · <a href="mailto:shea@mssheajohnson.com">shea@mssheajohnson.com</a> · <a href="/privacy">Privacy</a></footer>
 
-<footer>
-  <div class="narrow">&copy; Shea Johnson LLC &middot; <a href="/">Home</a> &middot; <a href="/shop">Shop</a> &middot; <a href="/blog/">Blog</a> &middot; <a href="/privacy">Privacy</a></div>
-</footer>
-
+<script>
+/* Load the SendFox form only when it is close to the screen (speed). */
+(function(){var els=document.querySelectorAll('[data-sf-form]');function load(el){if(el.dataset.sfDone)return;el.dataset.sfDone='1';var s=document.createElement('script');s.src='https://cdn.sendfox.com/js/embed.js';s.async=true;s.setAttribute('data-form',el.dataset.sfForm);s.setAttribute('data-api','https://sendfox.com');el.appendChild(s);}
+if(!('IntersectionObserver' in window)){els.forEach(load);return;}var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){load(e.target);io.unobserve(e.target);}});},{rootMargin:'600px 0px'});els.forEach(function(el){io.observe(el);});})();
+</script>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "3c6c1c1c4514467994a7167d63d522a3"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>
