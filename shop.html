@@ -31,7 +31,10 @@ a { color: inherit; }
 .uc-kicker { margin-top: 36px; font: 600 12px/1 "Inter", sans-serif; letter-spacing: 0.18em; text-transform: uppercase; color: var(--muted); }
 .uc h1 { margin-top: 16px; font: 400 clamp(40px, 5.2vw, 66px)/1.04 "Alta", Georgia, serif; }
 .uc-lede { margin-top: 20px; font-size: 19px; color: #55555C; max-width: 36ch; }
-.uc-form { margin-top: 24px; max-width: 420px; }
+.uc-cta { display: inline-block; margin-top: 26px; padding: 17px 34px; border-radius: 999px; background: #2B2B2E; color: #fff; font-weight: 600; font-size: 18px; line-height: 1.2; text-decoration: none; }
+.uc-cta:hover { background: #46464B; }
+.uc-or { margin-top: 34px; padding-top: 24px; border-top: 1px solid var(--line); max-width: 420px; color: #55555C; }
+.uc-form { margin-top: 14px; max-width: 420px; }
 .uc-form form { width: 100%; max-width: 420px; margin: 0 !important; box-sizing: border-box; }
 .uc-form button, .uc-form input[type=submit] { background: #2B2B2E !important; border-color: #2B2B2E !important; color: #fff !important; }
 .uc-fine { margin-top: 12px; font-size: 14px; color: var(--muted); }
@@ -48,7 +51,9 @@ footer a { display: inline-block; padding: 8px 0; }
   .uc-photo { width: 210px; margin: 0 auto; padding: 14px 14px 0; }
   .uc-photo img { aspect-ratio: 1 / 1.15; }
   .uc-kicker { margin-top: 22px; }
-  .uc-lede, .uc-form, .uc-form form { margin-inline: auto !important; }
+  .uc-lede, .uc-or, .uc-form, .uc-form form { margin-inline: auto !important; }
+  .uc-photo { width: 160px; }
+  .uc-cta { display: block; max-width: 420px; margin-inline: auto; }
   .socials { justify-content: center; }
 }
 </style>
@@ -59,8 +64,10 @@ footer a { display: inline-block; padding: 8px 0; }
   <div>
     <p class="uc-name">Shea Johnson</p>
     <p class="uc-kicker">Under construction</p>
-    <h1>Something new is on the way.</h1>
-    <p class="uc-lede">I'm making some updates to my website. Join my email list and I'll keep you posted.</p>
+    <h1>I'm open while I remodel.</h1>
+    <p class="uc-lede">My new website is on the way, but you don't have to wait for it. I build custom AI agents and set them up for busy business owners. Tell me about your business, and I'll take it from there.</p>
+    <a class="uc-cta" href="/ai-assistant#quote">Request a quote</a>
+    <p class="uc-or">Just looking? Join my email list and I'll tell you when the new site is up.</p>
     <div class="uc-form"><div class="phq-sf" data-sf-form="1xvp25"></div></div>
     <p class="uc-fine">Unsubscribe anytime.</p>
     <ul class="socials">
@@ -71,7 +78,6 @@ footer a { display: inline-block; padding: 8px 0; }
       <li><a href="https://www.facebook.com/mssheajohnson" aria-label="Facebook" target="_blank" rel="noopener" title="Facebook"><svg aria-hidden="true" focusable="false" width="24" height="24" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M9.101 23.691v-7.98H6.627v-3.667h2.474v-1.58c0-4.085 1.848-5.978 5.858-5.978.401 0 .955.042 1.468.103a8.68 8.68 0 0 1 1.141.195v3.325a8.623 8.623 0 0 0-.653-.036 26.805 26.805 0 0 0-.733-.009c-.707 0-1.259.096-1.675.309a1.686 1.686 0 0 0-.679.622c-.258.42-.374.995-.374 1.752v1.297h3.919l-.386 2.103-.287 1.564h-3.246v8.245C19.396 23.238 24 18.179 24 12.044c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.628 3.874 10.35 9.101 11.647Z"/></svg></a></li>
       <li><a href="https://x.com/mssheajohnson" aria-label="X" target="_blank" rel="noopener" title="X"><svg aria-hidden="true" focusable="false" width="24" height="24" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z"/></svg></a></li>
     </ul>
-    <p class="uc-quote">Need my help now? <a href="/ai-assistant#quote">Request a quote</a></p>
   </div>
 </main>
 <footer>© Shea Johnson LLC · <a href="mailto:shea@mssheajohnson.com">shea@mssheajohnson.com</a> · <a href="/privacy">Privacy</a></footer>
